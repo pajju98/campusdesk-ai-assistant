@@ -52,14 +52,22 @@ function applyTheme(theme) {
     const isLight = (theme === "light" || theme === "white");
     const activeTheme = isLight ? "light" : "dark";
 
+    document.documentElement.classList.toggle("light-mode", isLight);
+    document.documentElement.classList.toggle("dark-mode", !isLight);
+    document.documentElement.setAttribute("data-theme", activeTheme);
+
     if (document.body) {
         document.body.classList.toggle("light-mode", isLight);
+        document.body.classList.toggle("dark-mode", !isLight);
     }
-    document.documentElement.setAttribute("data-theme", activeTheme);
+
     localStorage.setItem("chatbot_theme", activeTheme);
     localStorage.setItem("theme", isLight ? "white" : "black");
 
-    const iconChar = isLight ? "☀️" : "🌙";
+    // Show the icon for the mode clicking will switch TO:
+    // Light mode active → show 🌙 (click for Dark Mode)
+    // Dark mode active  → show ☀️ (click for Light Mode)
+    const iconChar = isLight ? "🌙" : "☀️";
     const label = isLight ? "Switch to Dark Mode" : "Switch to Light Mode";
 
     const btn = document.getElementById("themeToggle") || document.getElementById("themeToggleBtn");
@@ -83,9 +91,9 @@ function initTheme() {
 }
 
 function toggleTheme() {
-    const isLight = document.body
-        ? document.body.classList.contains("light-mode")
-        : (document.documentElement.getAttribute("data-theme") === "light");
+    const isLight = document.documentElement.classList.contains("light-mode") ||
+        (document.body && document.body.classList.contains("light-mode")) ||
+        document.documentElement.getAttribute("data-theme") === "light";
     applyTheme(isLight ? "dark" : "light");
 }
 
@@ -93,19 +101,7 @@ function setupThemeToggle() {
     const btn = document.getElementById("themeToggle") || document.getElementById("themeToggleBtn");
     if (btn && !btn._themeListenerAttached) {
         btn._themeListenerAttached = true;
-        btn.addEventListener("click", () => {
-            document.body.classList.toggle("light-mode");
-            const isLight = document.body.classList.contains("light-mode");
-            const iconChar = isLight ? "☀️" : "🌙";
-            const icon = document.getElementById("themeIcon");
-            if (icon) {
-                icon.textContent = iconChar;
-            } else {
-                btn.textContent = iconChar;
-            }
-            localStorage.setItem("chatbot_theme", isLight ? "light" : "dark");
-            applyTheme(isLight ? "light" : "dark");
-        });
+        btn.addEventListener("click", toggleTheme);
     }
 }
 

@@ -12,12 +12,12 @@
             var savedTheme = localStorage.getItem('chatbot_theme') || localStorage.getItem('theme') || 'dark';
             var isLight = (savedTheme === 'light' || savedTheme === 'white');
             document.documentElement.setAttribute('data-theme', isLight ? 'light' : 'dark');
-            if (isLight) {
-                document.documentElement.classList.add('light-mode');
-            }
+            document.documentElement.classList.toggle('light-mode', isLight);
             document.addEventListener('DOMContentLoaded', function() {
+                var currentSaved = localStorage.getItem('chatbot_theme') || localStorage.getItem('theme') || 'dark';
+                var currentLight = (currentSaved === 'light' || currentSaved === 'white');
                 if (document.body) {
-                    document.body.classList.toggle('light-mode', isLight);
+                    document.body.classList.toggle('light-mode', currentLight);
                 }
             });
         })();
@@ -62,8 +62,8 @@
                         </svg>
                         <span class="btn-text">Clear Chat</span>
                     </button>
-                    <button type="button" id="themeToggle" class="header-btn theme-toggle-btn themeToggleBtn" data-id="themeToggleBtn" aria-label="Toggle Dark/Light Mode" title="Switch Theme">
-                        <span id="themeIcon">🌙</span>
+                    <button type="button" id="themeToggle" class="header-btn theme-toggle-btn themeToggleBtn" data-id="themeToggleBtn" aria-label="Switch to Light Mode" title="Switch to Light Mode">
+                        <span id="themeIcon">☀️</span>
                     </button>
                 </div>
             </div>

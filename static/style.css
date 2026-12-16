@@ -67,10 +67,10 @@
     --scrollbar-thumb: #334155;
 }
 
-body.light-mode,
 html.light-mode,
-[data-theme="light"],
-[data-theme="white"] {
+body.light-mode,
+html[data-theme="light"],
+html[data-theme="white"] {
     --bg-app: #f1f5f9;
     --bg-chat: #ffffff;
     --bg-header: #ffffff;
@@ -133,8 +133,9 @@ html.light-mode,
     --scrollbar-thumb: #cbd5e1;
 }
 
-[data-theme="dark"],
-[data-theme="black"] {
+html[data-theme="dark"],
+html[data-theme="black"],
+body.dark-mode {
     --bg-app: #0f172a;
     --bg-chat: #1e293b;
     --bg-header: #090d16;
