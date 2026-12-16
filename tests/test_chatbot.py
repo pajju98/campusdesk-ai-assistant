@@ -3,9 +3,15 @@
 test_chatbot_v2.py - Full Test Suite for Upgraded Student Query Chatbot
 Run with: python test_chatbot_v2.py
 """
+import os
 import re
 import sys
 sys.stdout.reconfigure(encoding='utf-8')
+
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, PROJECT_ROOT)
+
 from chatbot import get_response
 
 def strip_html(text):

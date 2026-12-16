@@ -1038,7 +1038,8 @@ NITS_DATA = [
 ]
 
 def main():
-    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+    project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    out_dir = os.path.join(project_root, "data")
     os.makedirs(out_dir, exist_ok=True)
     out_file = os.path.join(out_dir, "nits.json")
 

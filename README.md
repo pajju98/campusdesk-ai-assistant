@@ -1,6 +1,6 @@
-# 🎓 Student Query Chatbot (Mega India Edition)
+# 🎓 CampusDesk AI — Student Query Chatbot (Mega India Edition)
 
-A high-performance, beginner-friendly, web-based Student Query Chatbot supporting **100+ premier Indian engineering institutions** with verified official data, nationwide filters, regional Karnataka classifications, official KEA/KCET codes, JoSAA Home State quota insights, side-by-side comparison tables, and difflib fuzzy spell correction.
+A high-performance, beginner-friendly, web-based Student Query Chatbot supporting **100+ premier Indian engineering institutions** with verified official data, nationwide filters, regional Karnataka classifications, official KEA/KCET codes, JoSAA Home State quota insights, side-by-side comparison tables, and `difflib` fuzzy spell correction.
 
 ---
 
@@ -57,20 +57,32 @@ Built using **Python (Flask)** on the backend and modern **HTML/CSS/JavaScript**
 
 ```
 Chatbot_Edu/
-├── app.py                      ← Flask web server and /chat API endpoint
-├── chatbot.py                  ← Multi-dataset modular loader, NLP router, and response generators
-├── requirements.txt            ← Lightweight dependencies (Flask)
-├── README.md                   ← Complete project documentation
 ├── data/
 │   ├── colleges.json           ← Base verified premier colleges across India
 │   ├── iits.json               ← All 23 Indian Institutes of Technology
-│   ├── nits.json               ← All 31 National Institutes of Technology + IIEST Shibpur
-│   └── karnataka_engineering.json ← 40+ premier Karnataka institutions categorized by 4 regions
+│   ├── karnataka_engineering.json ← 40+ premier Karnataka institutions categorized by 4 regions
+│   └── nits.json               ← All 31 National Institutes of Technology + IIEST Shibpur
+├── scripts/
+│   ├── generate_karnataka.py   ← Dataset builder for Karnataka engineering colleges
+│   └── generate_nits.py        ← Dataset builder for all 31 NITs + IIEST Shibpur
+├── static/
+│   ├── script.js               ← Asynchronous chat handler, theme persistence, copy & keyboard input
+│   └── style.css               ← Dual-theme CSS variables, responsive message bubbles, and tables
 ├── templates/
 │   └── index.html              ← Responsive chat interface with single-row scrollable suggestion chips
-└── static/
-    ├── style.css               ← Dual-theme CSS variables, responsive message bubbles, and tables
-    └── script.js               ← Asynchronous chat handler, theme persistence, and keyboard input
+├── tests/
+│   ├── test_chatbot.py         ← Core capability test suite (47 tests)
+│   ├── test_fuzzy.py           ← Fuzzy matching & word-order tests (13 tests)
+│   ├── test_mega_dataset.py    ← Nationwide IIT/NIT/KEA/regional tests (29 tests)
+│   ├── test_paraphrases.py     ← Semantic paraphrase consistency suite (55 variations)
+│   ├── test_suggestions.py     ← Contextual follow-up chip tests (10 tests)
+│   ├── test_system.py          ← End-to-end Flask & frontend asset checks (21 tests)
+│   └── verify_live_api.py      ← Live HTTP endpoint smoke test (16 queries)
+├── .gitignore                  ← Ignores .venv, __pycache__, instance, .env, IDE, and OS files
+├── README.md                   ← Complete project documentation
+├── app.py                      ← Flask web server and /chat, /api/chat API endpoints
+├── chatbot.py                  ← Multi-dataset modular loader, NLP router, and response generators
+└── requirements.txt            ← Lightweight dependencies (Flask)
 ```
 
 ---
@@ -78,28 +90,41 @@ Chatbot_Edu/
 ## 🚀 Installation & Setup
 
 ### 1. Prerequisites
-- Python 3.8+ installed
+- Python 3.8+ installed (tested on Python 3.12)
 - Modern Web browser (Chrome, Edge, Firefox, Safari)
 
 ### 2. Install Dependencies
 ```bash
+python -m venv .venv
+
+# Windows PowerShell:
+.\.venv\Scripts\Activate.ps1
+# macOS / Linux:
+# source .venv/bin/activate
+
 pip install -r requirements.txt
 ```
 
 ### 3. Run the Verification Test Suites
-Run all four automated test suites (all 110 tests pass with 100%):
+Run all 6 automated offline test suites (175 checks total) from the project root:
 ```bash
 # Test 1: Mega Dataset, IITs, NITs, KEA Codes, Quotas, Regional Filters (29 tests)
-python test_mega_dataset.py
+python tests/test_mega_dataset.py
 
 # Test 2: Full Chatbot Core Capabilities (47 tests)
-python test_chatbot.py
+python tests/test_chatbot.py
 
 # Test 3: Fuzzy Matching, Typos & Word-Order Independence (13 tests)
-python test_fuzzy.py
+python tests/test_fuzzy.py
 
-# Test 4: Comprehensive System & Flask Route Checks (21 tests)
-python test_system.py
+# Test 4: Semantic Paraphrase Consistency (55 variations)
+python tests/test_paraphrases.py
+
+# Test 5: Contextual Suggestion Chips (10 tests)
+python tests/test_suggestions.py
+
+# Test 6: Comprehensive System & Flask Route Checks (21 tests)
+python tests/test_system.py
 ```
 
 ### 4. Start the Application
@@ -109,6 +134,18 @@ python app.py
 Open your browser and navigate to:
 ```
 http://127.0.0.1:5000
+```
+
+While the Flask server is running, you can optionally run the live API smoke test (16 queries) in another terminal:
+```bash
+python tests/verify_live_api.py
+```
+
+### 5. Regenerating Datasets (Optional)
+If you edit the dataset builder scripts, regenerate the JSON files under `data/` with:
+```bash
+python scripts/generate_nits.py
+python scripts/generate_karnataka.py
 ```
 
 ---

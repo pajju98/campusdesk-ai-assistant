@@ -1,7 +1,14 @@
 # -*- coding: utf-8 -*-
-"""test_suggestions.py - Verifies the new suggestions API field works correctly."""
-import urllib.request, json, sys
+"""test_suggestions.py - Verifies the suggestions API field works correctly."""
+import os
+import sys
 sys.stdout.reconfigure(encoding='utf-8')
+
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, PROJECT_ROOT)
+
+from app import app
 
 tests = [
     ("rvce fees",          ["RVCE fees", "RVCE courses", "KCET code for RVCE"]),
@@ -23,16 +30,13 @@ print("=" * 60)
 print("  TESTING CONTEXTUAL SUGGESTIONS API")
 print("=" * 60)
 
+client = app.test_client()
 passed = failed = 0
 for msg, expected_any in tests:
     try:
-        req = urllib.request.Request(
-            "http://127.0.0.1:5000/chat",
-            data=json.dumps({"message": msg}).encode(),
-            headers={"Content-Type": "application/json"}
-        )
-        with urllib.request.urlopen(req) as resp:
-            data = json.loads(resp.read().decode())
+        resp = client.post("/chat", json={"message": msg})
+        assert resp.status_code == 200, f"HTTP {resp.status_code}"
+        data = resp.get_json()
         chips = data.get("suggestions", [])
         has_chips = len(chips) >= 3
         match = any(e in chips for e in expected_any)
