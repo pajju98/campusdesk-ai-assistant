@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CampusDesk AI</title>
+    <link rel="stylesheet" href="file:///C:/Users/Prajwal/Desktop/Chatbot_Edu/static/style.css" />
+    <style>
+        /* Allow natural page height for complete full-view screenshot */
+        html, body {
+            height: auto !important;
+            overflow: visible !important;
+        }
+        .app-layout {
+            height: auto !important;
+            min-height: 100vh;
+            overflow: visible !important;
+        }
+        .chat-main, .chat-window {
+            height: auto !important;
+            overflow: visible !important;
+        }
+    </style>
+</head>
+<body class="light-mode">
+    <div class="app-layout">
+        <header class="app-header">
+            <div class="header-inner">
+                <div class="brand">
+                    <div class="brand-avatar">
+                        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                        <span class="ai-sparkle">✦</span>
+                    </div>
+                    <div class="brand-meta">
+                        <div class="brand-title-wrap">
+                            <h1 class="brand-name">CampusDesk AI</h1>
+                            <span class="brand-badge">Student Query Chatbot</span>
+                        </div>
+                        <div class="status-indicator">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Online • Karnataka &amp; Pan-India Admissions</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="header-btn" title="Clear chat history">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 6h18m-2 0v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6m3 0V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+                        </svg>
+                        <span class="btn-text">Clear Chat</span>
+                    </button>
+                    <button type="button" id="themeToggle" class="header-btn theme-toggle-btn">
+                        <span id="themeIcon">☀️</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="chat-main">
+            <div class="chat-window">
+                <div class="chat-messages">
+                    
+    <div class="message-card bot-card" id="welcomeMessage">
+        <div class="card-avatar bot-avatar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 2v3m0 14v3M2 12h3m14 0h3"/>
+                <path d="m4.93 4.93 2.12 2.12m9.9 9.9 2.12 2.12M4.93 19.07l2.12-2.12m9.9-9.9 2.12-2.12"/>
+            </svg>
+        </div>
+        <div class="card-body">
+            <div class="card-author">
+                <span class="author-name">CampusDesk AI</span>
+                <span class="author-tag">Admissions Assistant</span>
+            </div>
+            <div class="card-content">
+                <p class="welcome-heading">👋 <b>Hello! Welcome to CampusDesk AI.</b></p>
+                <p class="welcome-desc">I provide verified data on <b>100+ premier engineering institutions across India</b> — including all 23 IITs, all 31 NITs, and 40+ premier Karnataka Engineering Colleges.</p>
+                <div class="welcome-topics">
+                    <span class="topic-pill">📚 Branches &amp; Courses</span>
+                    <span class="topic-pill">💰 Verified Fees</span>
+                    <span class="topic-pill">🎯 Official KEA Codes</span>
+                    <span class="topic-pill">🏛️ JoSAA Quota Policy</span>
+                    <span class="topic-pill">🏠 Hostels &amp; Campus</span>
+                    <span class="topic-pill">⚖️ College Comparisons</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+                </div>
+            </div>
+        </main>
+
+        <footer class="chat-dock">
+            <div class="dock-container">
+                <div class="suggestions-shelf">
+                    <div class="suggestion-buttons">
+                        <button class="suggestion-btn"><span class="btn-chip-icon">🎯</span><span>All 23 IITs</span></button><button class="suggestion-btn"><span class="btn-chip-icon">🎯</span><span>All 31 NITs</span></button><button class="suggestion-btn"><span class="btn-chip-icon">🎯</span><span>KCET Code for RVCE</span></button><button class="suggestion-btn"><span class="btn-chip-icon">🎯</span><span>NITK Home State Quota</span></button>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <div class="input-capsule">
+                        <textarea id="userInput" rows="1" placeholder="Ask about IITs, NITs, KCET cutoffs, KEA codes, fees, branches..."></textarea>
+                        <button id="sendButton" class="send-btn" title="Send query">
+                            <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="m22 2-7 20-4-9-9-4Z"/>
+                                <path d="M22 2 11 13"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="input-disclaimer">CampusDesk AI provides verified admission intelligence across 100+ premier institutions. Always verify final round seat matrices on official portals.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

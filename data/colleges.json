@@ -1,0 +1,952 @@
+{
+  "_metadata": {
+    "description": "Verified college dataset for Student Query Chatbot",
+    "last_dataset_update": "2024-10-15",
+    "data_policy": "All fees and statistics are sourced from official college websites or official exam/counselling authority portals. Unverifiable fields are marked 'Not verified'. Fee figures may change each academic year — always confirm via official source links.",
+    "how_to_add_college": "Copy the structure of any entry below. Fill verified fields, set 'Not verified' for unknowns. Update last_verified and source_url for each key fact."
+  },
+  "colleges": [
+
+    {
+      "id": "nitk",
+      "name": "National Institute of Technology Karnataka (NITK), Surathkal",
+      "short_names": ["nitk", "nitk surathkal", "nit karnataka", "nit surathkal"],
+      "official_website": "https://www.nitk.ac.in",
+      "admissions_page": "https://www.nitk.ac.in/admissions",
+      "city": "Surathkal",
+      "state": "Karnataka",
+      "type": "Government (NIT — Deemed University)",
+      "established": 1960,
+      "naac_grade": "A+ (as published on official NAAC website)",
+      "nirf_rank": "Not verified — check https://www.nirfindia.org for current year",
+      "btech_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electrical and Electronics Engineering (EEE)",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Metallurgical and Materials Engineering",
+        "Mining Engineering",
+        "Information Technology (IT)",
+        "Artificial Intelligence",
+        "Computational and Data Science"
+      ],
+      "pg_programs": ["M.Tech (various branches)", "MBA", "MCA", "M.Sc.", "PhD"],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Qualify JEE Main (conducted by NTA). Participate in JoSAA / CSAB counselling for seat allotment. NRI/DASA scheme available for international students.",
+      "entrance_exams": ["JEE Main", "JoSAA Counselling", "CSAB (Special Rounds)", "DASA (International)"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum 75% aggregate (65% for SC/ST/PwD) or top 20 percentile in respective board.",
+      "fees": {
+        "tuition_per_semester_general": "Rs. 62,500",
+        "fee_waivers": "SC/ST/PwD: 100% tuition waiver. Income < Rs.1 lakh/year: Full remission. Income Rs.1–5 lakh/year: 2/3rd remission.",
+        "academic_year_reference": "As per NITK fee schedule (verify at nitk.ac.in for current year)",
+        "hostel_fees": "Additional — charged by NITK Hostels Trust per semester",
+        "source_url": "https://www.nitk.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Available on campus for both boys and girls. Hostel allocation provided to admitted students.",
+      "placements": {
+        "note": "Check official NITK Training & Placement cell for the latest placement report",
+        "placement_page": "https://www.nitk.ac.in/training-placement",
+        "stats_verified": "Not verified — official placement report figures not independently confirmed at time of dataset creation"
+      },
+      "scholarships": "Merit-cum-Means Scholarship by MHRD for NIT students. Income-based tuition fee remissions. Other central government scholarships applicable.",
+      "address": "National Institute of Technology Karnataka, Surathkal, P.O. Srinivasnagar, Mangaluru - 575 025, Karnataka, India",
+      "contact_email": "registrar@nitk.ac.in",
+      "contact_phone": "Not verified — check https://www.nitk.ac.in/contact",
+      "source_urls": ["https://www.nitk.ac.in", "https://josaa.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "iisc",
+      "name": "Indian Institute of Science (IISc), Bengaluru",
+      "short_names": ["iisc", "iisc bangalore", "iisc bengaluru", "indian institute of science"],
+      "official_website": "https://iisc.ac.in",
+      "admissions_page": "https://admissions.iisc.ac.in",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Government (Deemed University — Institute of National Importance)",
+      "established": 1909,
+      "naac_grade": "Not verified — check iisc.ac.in",
+      "nirf_rank": "Not verified — check https://www.nirfindia.org for current year",
+      "ug_programs": ["BS (Research) — 4-year undergraduate research program"],
+      "pg_programs": ["M.Tech", "M.Des", "MBA", "M.Sc. (Research)", "PhD"],
+      "btech_branches": ["IISc offers BS (Research) NOT B.Tech. Specialisations include: Physics, Chemistry, Biology, Mathematics, Earth and Environmental Science, Materials, Computer Science"],
+      "course_duration_ug": "4 Years (BS Research Program)",
+      "admission_process": "Admission to BS (Research) via JEE Advanced rank or IISER Aptitude Test (IAT). Candidates must apply through admissions.iisc.ac.in portal. Note: KVPY has been discontinued by DST and is NO longer accepted.",
+      "entrance_exams": ["JEE Advanced", "IISER Aptitude Test (IAT)"],
+      "eligibility_ug": "Passed Class 12 with Physics, Chemistry, Mathematics. JEE Advanced or IAT rank required. Check admissions.iisc.ac.in for current year criteria.",
+      "fees": {
+        "note": "Fee details for BS Research not independently verified in this dataset. Check official admissions portal.",
+        "source_url": "https://admissions.iisc.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Residential campus. Hostel accommodation available for students.",
+      "placements": {
+        "note": "IISc is primarily a research institution. Most BS graduates pursue PhD programs in India or abroad. Placement statistics differ from engineering colleges. Check official page.",
+        "placement_page": "Not verified"
+      },
+      "scholarships": "JRF/SRF fellowships for research students. Government fellowships applicable. Check admissions.iisc.ac.in.",
+      "address": "Indian Institute of Science, CV Raman Avenue, Bengaluru - 560 012, Karnataka, India",
+      "contact_email": "admissions@iisc.ac.in",
+      "contact_phone": "Not verified — check https://iisc.ac.in/contact",
+      "source_urls": ["https://iisc.ac.in", "https://admissions.iisc.ac.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "iitm",
+      "name": "Indian Institute of Technology Madras (IIT Madras)",
+      "short_names": ["iit madras", "iitm", "iit chennai"],
+      "official_website": "https://www.iitm.ac.in",
+      "admissions_page": "https://www.iitm.ac.in/academics",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "type": "Government (IIT — Institute of National Importance)",
+      "established": 1959,
+      "btech_branches": [
+        "Aerospace Engineering", "Biotechnology", "Chemical Engineering",
+        "Civil Engineering", "Computer Science and Engineering (CSE)",
+        "Electrical Engineering", "Engineering Design",
+        "Mechanical Engineering", "Metallurgical and Materials Engineering",
+        "Naval Architecture and Ocean Engineering", "Engineering Physics"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Qualify JEE Main → Qualify JEE Advanced → JoSAA Counselling for seat allotment.",
+      "entrance_exams": ["JEE Advanced (mandatory)", "JoSAA Counselling"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum 75% aggregate (65% for SC/ST/PwD) or top 20 percentile in respective board. Must clear JEE Advanced.",
+      "fees": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 per semester (plus institutional fees ~Rs. 15,500)",
+        "fee_waivers": "SC/ST/PwD: 100% tuition waiver. Income-based remissions available.",
+        "hostel_per_semester": "Approx. Rs. 15,000–20,000 per semester (hostel charges, excludes mess)",
+        "academic_year_reference": "Approximate figures — verify at iitm.ac.in for current academic year",
+        "source_url": "https://www.iitm.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Mandatory residential campus. All BTech students required to stay on campus.",
+      "placements": {
+        "note": "IIT Madras has an official placement report. Check https://placement.iitm.ac.in for latest batch data. Stats vary by year and branch.",
+        "placement_page": "https://placement.iitm.ac.in"
+      },
+      "scholarships": "MCM Scholarship (MHRD). Fee remissions based on family income. PM Scholarship scheme. State government scholarships applicable.",
+      "address": "Indian Institute of Technology Madras, Chennai - 600 036, Tamil Nadu, India",
+      "contact_email": "Not verified — check https://www.iitm.ac.in/contact",
+      "contact_phone": "+91-44-2257-8000 (Institute Switchboard — verify at iitm.ac.in)",
+      "source_urls": ["https://www.iitm.ac.in", "https://josaa.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "iitb",
+      "name": "Indian Institute of Technology Bombay (IIT Bombay)",
+      "short_names": ["iit bombay", "iitb", "iit mumbai"],
+      "official_website": "https://www.iitb.ac.in",
+      "admissions_page": "https://www.iitb.ac.in/en/education/undergraduate-admission",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "Government (IIT — Institute of National Importance)",
+      "established": 1958,
+      "btech_branches": [
+        "Aerospace Engineering", "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)", "Electrical Engineering",
+        "Engineering Physics", "Mechanical Engineering",
+        "Metallurgical Engineering and Materials Science",
+        "Environmental Science and Engineering",
+        "Mathematics and Computing"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Qualify JEE Main → Qualify JEE Advanced → JoSAA Counselling.",
+      "entrance_exams": ["JEE Advanced (mandatory)", "JoSAA Counselling"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum 75% (65% SC/ST/PwD) or top 20 percentile. Must clear JEE Advanced.",
+      "fees": {
+        "tuition_per_semester_general": "Approx. Rs. 1,07,000–1,34,000 per semester (varies by academic session)",
+        "fee_waivers": "SC/ST/PwD: 100% tuition waiver. Income-based remissions for other categories.",
+        "hostel_per_semester": "Approx. Rs. 19,000–20,000 per semester (hostel seat rent + amenities)",
+        "academic_year_reference": "Approximate — verify at iitb.ac.in for current year",
+        "source_url": "https://www.iitb.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Mandatory residential campus for BTech students.",
+      "placements": {
+        "note": "Official placement statistics available at IIT Bombay Placement Cell. Check official portal for batch-year specific data.",
+        "placement_page": "https://www.iitb.ac.in/en/placementcell"
+      },
+      "scholarships": "MCM Scholarship (MHRD). Fee remissions. Various central and state government schemes.",
+      "address": "Indian Institute of Technology Bombay, Powai, Mumbai - 400 076, Maharashtra, India",
+      "contact_email": "Not verified — check https://www.iitb.ac.in",
+      "contact_phone": "+91-22-2572-2545 (Switchboard — verify at iitb.ac.in)",
+      "source_urls": ["https://www.iitb.ac.in", "https://josaa.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "iitd",
+      "name": "Indian Institute of Technology Delhi (IIT Delhi)",
+      "short_names": ["iit delhi", "iitd", "iit new delhi"],
+      "official_website": "https://home.iitd.ac.in",
+      "admissions_page": "https://home.iitd.ac.in/admissions.php",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "type": "Government (IIT — Institute of National Importance)",
+      "established": 1961,
+      "btech_branches": [
+        "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering", "Engineering Physics",
+        "Mathematics and Computing", "Mechanical Engineering",
+        "Production and Industrial Engineering",
+        "Textile and Fibre Engineering",
+        "Biochemical Engineering and Biotechnology"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Qualify JEE Main → Qualify JEE Advanced → JoSAA Counselling.",
+      "entrance_exams": ["JEE Advanced (mandatory)", "JoSAA Counselling"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum 75% (65% SC/ST/PwD) or top 20 percentile. Must clear JEE Advanced.",
+      "fees": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 per semester + institutional/amenity charges (~Rs. 22,000–31,000 per semester)",
+        "fee_waivers": "SC/ST/PwD: 100% tuition waiver. Income-based fee remissions available.",
+        "hostel_per_semester": "Approx. Rs. 8,000–10,000 per semester (seat rent + amenities)",
+        "academic_year_reference": "Approximate — verify at home.iitd.ac.in for current year",
+        "source_url": "https://home.iitd.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Residential campus. Hostels available for all BTech students.",
+      "placements": {
+        "note": "Official placement report published by IIT Delhi Career Services. Check official portal for latest batch data.",
+        "placement_page": "https://careers.iitd.ac.in"
+      },
+      "scholarships": "MCM Scholarship (MHRD). Income-based fee remissions. Central/State government schemes applicable.",
+      "address": "Indian Institute of Technology Delhi, Hauz Khas, New Delhi - 110 016, Delhi, India",
+      "contact_email": "Not verified — check https://home.iitd.ac.in",
+      "contact_phone": "+91-11-2659-1999 (Switchboard — verify at iitd.ac.in)",
+      "source_urls": ["https://home.iitd.ac.in", "https://josaa.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "iitk",
+      "name": "Indian Institute of Technology Kanpur (IIT Kanpur)",
+      "short_names": ["iit kanpur", "iitk"],
+      "official_website": "https://www.iitk.ac.in",
+      "admissions_page": "https://www.iitk.ac.in/doaa/admissions",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "type": "Government (IIT — Institute of National Importance)",
+      "established": 1959,
+      "btech_branches": [
+        "Aerospace Engineering", "Biological Sciences and Bio-Engineering",
+        "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering", "Materials Science and Engineering",
+        "Mathematics and Scientific Computing", "Mechanical Engineering",
+        "Physics"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Qualify JEE Main → Qualify JEE Advanced → JoSAA Counselling. CSE at IIT Kanpur closes at very high ranks (General CRL closing rank ~252 in 2024).",
+      "entrance_exams": ["JEE Advanced (mandatory)", "JoSAA Counselling"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum 75% (65% SC/ST/PwD) or top 20 percentile. Must clear JEE Advanced.",
+      "fees": {
+        "note": "Fee structure similar to other IITs. Verify at iitk.ac.in for current year.",
+        "source_url": "https://www.iitk.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Mandatory residential campus. Hostel accommodation available for all students.",
+      "placements": {
+        "note": "Check IITK Placement Office for latest official placement statistics.",
+        "placement_page": "https://www.iitk.ac.in/spo"
+      },
+      "scholarships": "MCM Scholarship. Income-based fee remissions. Various central government schemes.",
+      "address": "Indian Institute of Technology Kanpur, Kalyanpur, Kanpur - 208 016, Uttar Pradesh, India",
+      "contact_email": "Not verified — check https://www.iitk.ac.in",
+      "contact_phone": "+91-512-259-7000 (Switchboard — verify at iitk.ac.in)",
+      "source_urls": ["https://www.iitk.ac.in", "https://josaa.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "iith",
+      "name": "Indian Institute of Technology Hyderabad (IIT Hyderabad)",
+      "short_names": ["iit hyderabad", "iith", "iit hyd"],
+      "official_website": "https://www.iith.ac.in",
+      "admissions_page": "https://www.iith.ac.in/admissions",
+      "city": "Sangareddy (Kandi Campus)",
+      "state": "Telangana",
+      "type": "Government (IIT — Institute of National Importance)",
+      "established": 2008,
+      "btech_branches": [
+        "Artificial Intelligence",
+        "Biomedical Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Computational Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering",
+        "Engineering Physics",
+        "Materials Science and Metallurgical Engineering",
+        "Mathematics and Computing",
+        "Mechanical and Aerospace Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Qualify JEE Main → Qualify JEE Advanced → JoSAA Counselling.",
+      "entrance_exams": ["JEE Advanced (mandatory)", "JoSAA Counselling"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum 75% (65% SC/ST/PwD) or top 20 percentile. Must clear JEE Advanced.",
+      "fees": {
+        "note": "Fee structure follows IIT norms. Check https://www.iith.ac.in for current year schedule.",
+        "source_url": "https://www.iith.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Residential campus with hostels for boys and girls.",
+      "placements": {
+        "note": "Official placement statistics available from IIT Hyderabad Career Development Services. Check official portal.",
+        "placement_page": "https://www.iith.ac.in/cds"
+      },
+      "scholarships": "MCM Scholarship. Fee remissions. Central government schemes applicable.",
+      "address": "Indian Institute of Technology Hyderabad, Kandi, Sangareddy - 502 285, Telangana, India",
+      "contact_email": "Not verified — check https://www.iith.ac.in/contact",
+      "contact_phone": "Not verified — check https://www.iith.ac.in",
+      "source_urls": ["https://www.iith.ac.in", "https://josaa.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "manipal",
+      "name": "Manipal Institute of Technology (MIT), Manipal",
+      "short_names": ["manipal", "mit manipal", "manipal institute", "manipal institute of technology"],
+      "official_website": "https://manipal.edu/mit.html",
+      "admissions_page": "https://manipal.edu/mit/admission.html",
+      "city": "Manipal (Udupi District)",
+      "state": "Karnataka",
+      "type": "Private (Deemed University — Manipal Academy of Higher Education)",
+      "established": 1957,
+      "btech_branches": [
+        "Aeronautical Engineering", "Automobile Engineering",
+        "Biomedical Engineering", "Biotechnology",
+        "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Computer Science and Engineering – AI & ML",
+        "Construction Technology and Management",
+        "Electrical and Electronics Engineering (EEE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electronics and Computer Engineering",
+        "Industrial and Production Engineering",
+        "Information Technology (IT)",
+        "Instrumentation and Control Engineering",
+        "Mechanical Engineering", "Mechatronics"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Apply via MET (Manipal Entrance Test). Final rank = 50% MET score + 50% Class 12 marks. Counselling through Manipal Directorate of Admissions.",
+      "entrance_exams": ["MET (Manipal Entrance Test)", "JEE Main (scores also considered)"],
+      "eligibility_btech": "Passed Class 12 with Physics, Mathematics, and English as compulsory subjects, plus Chemistry/Biotechnology/Biology/Technical subject. Minimum 50% aggregate in Physics, Mathematics, and one optional subject.",
+      "fees": {
+        "tuition_annual_approx": "Approx. Rs. 2.5 Lakhs to Rs. 3.5+ Lakhs per year (varies by branch)",
+        "total_4year_approx": "Approx. Rs. 13 Lakhs to Rs. 16+ Lakhs for 4 years (tuition only, excludes hostel)",
+        "caution_deposit": "Rs. 10,000 (one-time, refundable)",
+        "hostel_annual_approx": "Approx. Rs. 1.2 Lakhs to Rs. 1.6+ Lakhs per year",
+        "academic_year_reference": "Approximate — verify at manipal.edu for current year fee schedule",
+        "source_url": "https://manipal.edu/mit.html",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — hostel facilities available on campus for boys and girls.",
+      "placements": {
+        "note": "MIT Manipal placement statistics available via official Placement Cell. Check official portal for latest batch-wise data. Figures vary by branch and year.",
+        "placement_page": "https://manipal.edu/mit/campus-life/career-center.html"
+      },
+      "scholarships": "Merit-based scholarships based on MET rank and Class 12 performance. Check manipal.edu for current scholarship schemes.",
+      "address": "Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal - 576 104, Karnataka, India",
+      "contact_email": "admissions@manipal.edu",
+      "contact_phone": "Not verified — check https://manipal.edu/mit for current contact details",
+      "source_urls": ["https://manipal.edu/mit.html", "https://manipal.edu/mit/admission.html"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "vtu",
+      "name": "Visvesvaraya Technological University (VTU), Belagavi",
+      "short_names": ["vtu", "vtu belagavi", "visvesvaraya technological university"],
+      "official_website": "https://vtu.ac.in",
+      "admissions_page": "https://vtu.ac.in/en/academics/admissions",
+      "city": "Belagavi (Belgaum)",
+      "state": "Karnataka",
+      "type": "Government (State Technological University)",
+      "established": 1998,
+      "note": "VTU is a affiliating university with 200+ affiliated engineering colleges across Karnataka. The university itself is not a teaching college for BTech admissions.",
+      "btech_branches": "VTU-affiliated colleges offer all standard engineering branches. Common ones include: CSE, ECE, EEE, Mechanical, Civil, ISE, Chemical, Biotechnology, and more.",
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Admissions to VTU-affiliated colleges via KCET (Karnataka Common Entrance Test) conducted by Karnataka Examinations Authority (KEA), or COMEDK UGET for Consortium seats. JEE Main accepted for certain quotas.",
+      "entrance_exams": ["KCET (Karnataka CET)", "COMEDK UGET", "JEE Main (select quotas)"],
+      "eligibility_btech": "Passed Class 12 with Physics and Mathematics as compulsory subjects + Chemistry/Biotechnology/Computer Science/Electronics. Minimum 45% aggregate (40% for reserved categories).",
+      "fees": {
+        "note": "Fees vary significantly by affiliated college and type (government/aided/unaided). KCET-allotted government colleges have regulated lower fees; private unaided colleges have higher fees. Check KEA website and specific college for accurate figures.",
+        "source_url": "https://kea.kar.nic.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Depends on individual affiliated college. Many VTU-affiliated colleges have hostel facilities.",
+      "placements": {
+        "note": "Placement statistics vary per affiliated college. VTU itself does not publish centralized placement data.",
+        "placement_page": "Check individual affiliated college placement cells."
+      },
+      "address": "Visvesvaraya Technological University, Jnana Sangama, Belagavi - 590 018, Karnataka, India",
+      "contact_email": "Not verified — check https://vtu.ac.in/contact",
+      "contact_phone": "Not verified — check https://vtu.ac.in",
+      "source_urls": ["https://vtu.ac.in", "https://kea.kar.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "nitTrichy",
+      "name": "National Institute of Technology Tiruchirappalli (NIT Trichy)",
+      "short_names": ["nit trichy", "nit tiruchirappalli", "nittr", "nitt"],
+      "official_website": "https://www.nitt.edu",
+      "admissions_page": "https://www.nitt.edu/home/academics/admissions",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "type": "Government (NIT — Deemed University)",
+      "established": 1964,
+      "btech_branches": [
+        "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Electrical and Electronics Engineering (EEE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Instrumentation and Control Engineering",
+        "Mechanical Engineering",
+        "Metallurgical and Materials Engineering",
+        "Production Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Qualify JEE Main → JoSAA / CSAB Counselling for seat allotment.",
+      "entrance_exams": ["JEE Main", "JoSAA Counselling", "CSAB (Special Rounds)"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum 75% (65% SC/ST/PwD) or top 20 percentile in board.",
+      "fees": {
+        "note": "NIT fee structure similar to NITK. Tuition fee ~Rs. 62,500/semester for general category. Verify at nitt.edu for current year.",
+        "source_url": "https://www.nitt.edu",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — residential campus. Separate hostels for boys and girls.",
+      "placements": {
+        "note": "Check NIT Trichy Placement Cell for official placement data.",
+        "placement_page": "https://www.nitt.edu/home/students/placements"
+      },
+      "scholarships": "MCM Scholarship (MHRD). Income-based fee remissions. Central/State government scholarships.",
+      "address": "National Institute of Technology, Tiruchirappalli - 620 015, Tamil Nadu, India",
+      "contact_email": "Not verified — check https://www.nitt.edu/home/contact",
+      "contact_phone": "Not verified — check https://www.nitt.edu",
+      "source_urls": ["https://www.nitt.edu", "https://josaa.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "dtu",
+      "name": "Delhi Technological University (DTU), Delhi",
+      "short_names": ["dtu", "dtu delhi", "delhi technological university"],
+      "official_website": "https://www.dtu.ac.in",
+      "admissions_page": "https://www.dtu.ac.in/Web/Departments/admissions.php",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "type": "Government (State University — Delhi Government)",
+      "established": 1941,
+      "btech_branches": [
+        "Applied Mathematics and Computing",
+        "Biotechnology", "Chemical Engineering",
+        "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electrical Engineering", "Environmental Engineering",
+        "Information Technology (IT)",
+        "Mechanical Engineering",
+        "Production and Industrial Engineering",
+        "Software Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "JEE Main score → JAC Delhi (Joint Admission Counselling) for Delhi-domicile students. Note: 85% seats reserved for Delhi students, 15% for outside Delhi.",
+      "entrance_exams": ["JEE Main", "JAC Delhi Counselling"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics, and English. Minimum 60% aggregate in PCM+English.",
+      "fees": {
+        "note": "DTU is a state university; fees are significantly lower than private colleges. Verify current fee schedule at dtu.ac.in.",
+        "source_url": "https://www.dtu.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — hostel facilities available on campus.",
+      "placements": {
+        "note": "DTU has an active placement cell. Check official DTU Placement Cell for latest placement statistics.",
+        "placement_page": "https://www.dtu.ac.in/Web/Departments/traning_placement.php"
+      },
+      "scholarships": "State and central government scholarship schemes applicable. Check dtu.ac.in.",
+      "address": "Delhi Technological University, Shahbad Daulatpur, Main Bawana Road, Delhi - 110 042, India",
+      "contact_email": "Not verified — check https://www.dtu.ac.in",
+      "contact_phone": "+91-11-2787-1018 (Verify at dtu.ac.in — may have changed)",
+      "source_urls": ["https://www.dtu.ac.in", "https://jacdelhi.admissions.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "vit",
+      "name": "Vellore Institute of Technology (VIT), Vellore",
+      "short_names": ["vit", "vit vellore", "vellore institute", "vellore institute of technology"],
+      "official_website": "https://vit.ac.in",
+      "admissions_page": "https://vit.ac.in/admissions",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "type": "Private (Deemed University)",
+      "established": 1984,
+      "btech_branches": [
+        "Biotechnology", "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Computer Science and Engineering – AI & ML",
+        "Computer Science and Engineering – Data Science",
+        "Computer Science and Engineering – Cyber Security",
+        "Electrical and Electronics Engineering (EEE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electronics and Computer Engineering",
+        "Information Technology (IT)",
+        "Mechanical Engineering",
+        "Mechanical Engineering (Automotive Engineering)",
+        "Production and Industrial Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Apply via VITEEE (VIT Engineering Entrance Exam) — conducted online. Counselling through VITEEE online portal after results.",
+      "entrance_exams": ["VITEEE (VIT Engineering Entrance Examination)"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics/Biology (PCM/PCB). Minimum 60% aggregate in PCM/PCB (50% for SC/ST and students from J&K, Ladakh, and northeastern states). Date of birth on or after 1 July 2002 (for 2024 admission — verify current year cut-off).",
+      "fees": {
+        "note": "VIT uses a category-based fee system (Categories 1–5) based on VITEEE rank. Group A (traditional branches) and Group B (CS/ECE) have different base fees. Group B fees start higher.",
+        "tuition_cat1_group_a_approx": "Approx. Rs. 1.73 Lakhs to Rs. 1.98 Lakhs per year (Category 1, Group A)",
+        "caution_deposit": "Rs. 3,000 (one-time, refundable)",
+        "academic_year_reference": "Approximate — verify current fee schedule at vit.ac.in",
+        "source_url": "https://vit.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — hostel facilities available for boys and girls. AC and non-AC options available. Hostel fee charged separately.",
+      "placements": {
+        "note": "VIT has an active placement program. Official statistics published by the Placement Division. Check official portal for batch-wise data.",
+        "placement_page": "https://vit.ac.in/vit-placements"
+      },
+      "scholarships": "Rank-based scholarships via VITEEE. Check vit.ac.in for current schemes and eligibility.",
+      "address": "VIT University, Vellore - 632 014, Tamil Nadu, India",
+      "contact_email": "ugadmission@vit.ac.in",
+      "contact_phone": "Not verified — check https://vit.ac.in/contact",
+      "source_urls": ["https://vit.ac.in", "https://vit.ac.in/admissions"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "annauniv",
+      "name": "Anna University, Chennai",
+      "short_names": ["anna university", "anna univ", "au chennai"],
+      "official_website": "https://www.annauniv.edu",
+      "admissions_page": "https://www.annauniv.edu/admissions",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "type": "Government (State University — Tamil Nadu Government)",
+      "established": 1978,
+      "note": "Anna University is an affiliating university for 500+ engineering colleges in Tamil Nadu. Main campus at Guindy, Chennai is a teaching institution.",
+      "btech_branches": "Wide range across affiliated colleges and main campus: CSE, ECE, EEE, Mechanical, Civil, IT, Chemical, Biotechnology, Aerospace, and more.",
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Admissions through TNEA (Tamil Nadu Engineering Admissions). No JEE required. Selection strictly based on Class 12 marks (Maths out of 100 + Physics & Chemistry combined out of 100 = 200 total).",
+      "entrance_exams": ["TNEA (Tamil Nadu Engineering Admissions — mark-based, no entrance exam)"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics as per Tamil Nadu government eligibility norms for TNEA.",
+      "fees": {
+        "note": "Fees differ significantly between government colleges (very low) and private unaided colleges (higher). Anna University main campus fees are lower as a government institution. Verify at annauniv.edu.",
+        "source_url": "https://www.annauniv.edu",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — hostel available at Anna University main campus (Guindy). Affiliated college hostels vary.",
+      "placements": {
+        "note": "Placement statistics vary per affiliated college. Anna University main campus has a placement cell. Check official portal.",
+        "placement_page": "https://www.annauniv.edu/Placement/"
+      },
+      "scholarships": "Tamil Nadu government scholarships. Central government schemes. Check annauniv.edu.",
+      "address": "Anna University, Sardar Patel Road, Guindy, Chennai - 600 025, Tamil Nadu, India",
+      "contact_email": "Not verified — check https://www.annauniv.edu/contact",
+      "contact_phone": "+91-44-2235-8923 (Verify at annauniv.edu — may have changed)",
+      "source_urls": ["https://www.annauniv.edu", "https://www.annauniv.edu/tnea"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "jadavpur",
+      "name": "Jadavpur University, Kolkata",
+      "short_names": ["jadavpur", "jadavpur university", "ju kolkata"],
+      "official_website": "https://jadavpuruniversity.in",
+      "admissions_page": "https://jadavpuruniversity.in/admissions",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "type": "Government (State University — West Bengal Government)",
+      "established": 1955,
+      "btech_branches": [
+        "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering",
+        "Electronics and Telecommunication Engineering",
+        "Food Technology and Biochemical Engineering",
+        "Information Technology (IT)",
+        "Instrumentation and Electronics Engineering",
+        "Mechanical Engineering",
+        "Power Engineering",
+        "Construction Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Qualify WBJEE (West Bengal Joint Entrance Examination) → WBJEEB Counselling. Note: 90% of general category seats and all reserved category seats are for West Bengal domicile students.",
+      "entrance_exams": ["WBJEE (West Bengal Joint Entrance Examination)", "WBJEEB Counselling"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum 60% aggregate in PCM (45% for SC/ST/OBC-A/OBC-B/PwD). Minimum 60% marks in Mathematics individually. West Bengal domicile required for majority of seats.",
+      "fees": {
+        "note": "As a government university, Jadavpur University fees are among the lowest for engineering in India. Verify exact fee schedule at jadavpuruniversity.in.",
+        "source_url": "https://jadavpuruniversity.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — hostel facilities available for boys and girls on campus.",
+      "placements": {
+        "note": "Jadavpur University has a Career Guidance and Counselling Cell. Check official portal for placement statistics.",
+        "placement_page": "https://jadavpuruniversity.in/career-guidance"
+      },
+      "scholarships": "State and central government scholarships. Check jadavpuruniversity.in for current schemes.",
+      "address": "Jadavpur University, 188, Raja S.C. Mallick Road, Kolkata - 700 032, West Bengal, India",
+      "contact_email": "Not verified — check https://jadavpuruniversity.in/contact",
+      "contact_phone": "+91-33-2414-6000 (Verify at jadavpuruniversity.in — may have changed)",
+      "source_urls": ["https://jadavpuruniversity.in", "https://wbjeeb.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "bms",
+      "name": "BMS College of Engineering, Bengaluru",
+      "short_names": ["bms", "bms college", "bms college of engineering", "bmsce"],
+      "official_website": "https://www.bmsce.ac.in",
+      "admissions_page": "https://www.bmsce.ac.in/home/Admissions",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Private Aided (Autonomous — Affiliated to VTU)",
+      "established": 1946,
+      "btech_branches": [
+        "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Electrical and Electronics Engineering (EEE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electronics and Instrumentation Engineering",
+        "Industrial Engineering and Management",
+        "Information Science and Engineering (ISE)",
+        "Mechanical Engineering",
+        "Medical Electronics",
+        "Telecommunication Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Admissions via KCET (for Karnataka domicile students) or COMEDK UGET (all India). Management quota seats available. Counselling via respective authorities.",
+      "entrance_exams": ["KCET (Karnataka CET)", "COMEDK UGET"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum marks as per KEA/COMEDK norms.",
+      "fees": {
+        "note": "As a private aided autonomous college, fees differ for government quota and management quota seats. KCET-allotted seats have regulated fees; management quota is higher. Verify current fee schedule at bmsce.ac.in.",
+        "source_url": "https://www.bmsce.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — hostel facilities available.",
+      "placements": {
+        "note": "BMS College has a Training and Placement Division. Check official portal for latest placement data.",
+        "placement_page": "https://www.bmsce.ac.in/home/Training-Placement"
+      },
+      "scholarships": "Government scholarships via Karnataka state. Check bmsce.ac.in for institutional scholarships.",
+      "address": "BMS College of Engineering, Bull Temple Road, Basavanagudi, Bengaluru - 560 019, Karnataka, India",
+      "contact_email": "principal@bmsce.ac.in",
+      "contact_phone": "Not verified — check https://www.bmsce.ac.in/home/Contact-Us",
+      "source_urls": ["https://www.bmsce.ac.in", "https://kea.kar.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "ramaiah",
+      "name": "M.S. Ramaiah Institute of Technology, Bengaluru",
+      "short_names": ["ramaiah", "msrit", "ms ramaiah", "ramaiah institute", "ramaiah institute of technology"],
+      "official_website": "https://www.msrit.edu",
+      "admissions_page": "https://www.msrit.edu/admissions.html",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Private Aided (Autonomous — Affiliated to VTU)",
+      "established": 1962,
+      "btech_branches": [
+        "Artificial Intelligence and Machine Learning",
+        "Biotechnology", "Chemical Engineering",
+        "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Computer Science and Engineering – Data Science",
+        "Electronics and Communication Engineering (ECE)",
+        "Electrical and Electronics Engineering (EEE)",
+        "Information Science and Engineering (ISE)",
+        "Mechanical Engineering",
+        "Mechanical Engineering (Automotive Engineering)",
+        "Medical Electronics"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Admissions via COMEDK UGET (main route) or KCET for Karnataka domicile students. Management quota available. Counselling via COMEDK or KEA.",
+      "entrance_exams": ["COMEDK UGET", "KCET (Karnataka CET)", "JEE Main (limited quotas)"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum marks as per COMEDK/KEA norms.",
+      "fees": {
+        "note": "Fees vary for KCET quota and COMEDK/management quota seats. Verify current schedule at msrit.edu.",
+        "source_url": "https://www.msrit.edu",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — hostel available for boys and girls.",
+      "placements": {
+        "note": "MSRIT has a Training and Placement Department. Check official portal for latest placement data.",
+        "placement_page": "https://www.msrit.edu/industry-interactions.html"
+      },
+      "scholarships": "Government scholarships via Karnataka state. Institutional scholarships — check msrit.edu.",
+      "address": "M.S. Ramaiah Institute of Technology, MSRIT Post, MSR Nagar, Bengaluru - 560 054, Karnataka, India",
+      "contact_email": "principal@msrit.edu",
+      "contact_phone": "Not verified — check https://www.msrit.edu/contact-us.html",
+      "source_urls": ["https://www.msrit.edu", "https://comedk.org"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "nitc",
+      "name": "National Institute of Technology Calicut (NIT Calicut)",
+      "short_names": ["nit calicut", "nitc", "nit kozhikode"],
+      "official_website": "https://nitc.ac.in",
+      "admissions_page": "https://nitc.ac.in/index.php/?url=admissions",
+      "city": "Kozhikode (Calicut)",
+      "state": "Kerala",
+      "type": "Government (NIT — Deemed University)",
+      "established": 1961,
+      "btech_branches": [
+        "Biotechnology and Biochemical Engineering",
+        "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering",
+        "Electronics and Communication Engineering (ECE)",
+        "Mechanical Engineering",
+        "Production Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Qualify JEE Main → JoSAA / CSAB Counselling. DASA scheme for international/NRI students.",
+      "entrance_exams": ["JEE Main", "JoSAA Counselling", "CSAB (Special Rounds)", "DASA (International)"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum 75% (65% SC/ST/PwD) or top 20 percentile in board.",
+      "fees": {
+        "note": "NIT fee structure applies — tuition ~Rs. 62,500/semester for general category. Verify at nitc.ac.in for current year.",
+        "source_url": "https://nitc.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — residential campus. Hostels for boys and girls.",
+      "placements": {
+        "note": "Check NIT Calicut Training & Placement Cell for official placement statistics.",
+        "placement_page": "https://nitc.ac.in/index.php/?url=placements"
+      },
+      "scholarships": "MCM Scholarship (MHRD). Fee remissions. Central/State government scholarships.",
+      "address": "National Institute of Technology Calicut, NIT Campus P.O., Kozhikode - 673 601, Kerala, India",
+      "contact_email": "Not verified — check https://nitc.ac.in/contact",
+      "contact_phone": "Not verified — check https://nitc.ac.in",
+      "source_urls": ["https://nitc.ac.in", "https://josaa.nic.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "coep",
+      "name": "College of Engineering Pune (COEP Technological University)",
+      "short_names": ["coep", "coep pune", "college of engineering pune", "coep technological university"],
+      "official_website": "https://www.coeptech.ac.in",
+      "admissions_page": "https://www.coeptech.ac.in/admission",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "Government (Autonomous — Technological University since 2022)",
+      "established": 1854,
+      "btech_branches": [
+        "Chemical Engineering", "Civil Engineering",
+        "Computer Engineering",
+        "Electrical Engineering",
+        "Electronics and Telecommunication Engineering",
+        "Instrumentation and Control Engineering",
+        "Mechanical Engineering",
+        "Metallurgy and Materials Science",
+        "Production Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Admissions via MHT-CET (Maharashtra state students) or JEE Main (All India seats). Counselling through Centralized Admission Process (CAP) managed by Maharashtra State Common Entrance Test Cell (MAHACET).",
+      "entrance_exams": ["MHT-CET", "JEE Main (All India seats)", "CAP Maharashtra"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics as per Maharashtra state eligibility norms for MHT-CET.",
+      "fees": {
+        "note": "As a government autonomous institution, fees are regulated and lower than private colleges. Verify current fee schedule at coeptech.ac.in.",
+        "source_url": "https://www.coeptech.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — hostel facilities available.",
+      "placements": {
+        "note": "COEP has a Training and Placement Cell. Check official portal for latest placement data.",
+        "placement_page": "https://www.coeptech.ac.in/placement"
+      },
+      "scholarships": "Maharashtra government scholarships. Central government scholarship schemes. Check coeptech.ac.in.",
+      "address": "COEP Technological University, Wellesley Road, Shivajinagar, Pune - 411 005, Maharashtra, India",
+      "contact_email": "Not verified — check https://www.coeptech.ac.in/contact",
+      "contact_phone": "Not verified — check https://www.coeptech.ac.in",
+      "source_urls": ["https://www.coeptech.ac.in", "https://cetcell.mahacet.org"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "jntuh",
+      "name": "Jawaharlal Nehru Technological University Hyderabad (JNTUH)",
+      "short_names": ["jntuh", "jntu hyderabad", "jntu", "jawaharlal nehru technological university"],
+      "official_website": "https://jntuh.ac.in",
+      "admissions_page": "https://jntuh.ac.in/pg-ug-admissions",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "type": "Government (State Technological University — Telangana Government)",
+      "established": 1972,
+      "note": "JNTUH is primarily an affiliating university for engineering colleges in Telangana. It has constituent colleges in Hyderabad, Jagtial, Manthani, and Sultanpur.",
+      "btech_branches": "All standard engineering branches through affiliated colleges: CSE, ECE, EEE, Mechanical, Civil, IT, Chemical, Biotechnology, and more.",
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "TS EAMCET (Telangana State Engineering, Agriculture & Medical Common Entrance Test) → TS EAMCET Counselling by TSCHE.",
+      "entrance_exams": ["TS EAMCET", "TS EAMCET Counselling"],
+      "eligibility_btech": "Passed Class 12 with Physics, Mathematics, and Chemistry/Biotechnology/Computer Science as per Telangana state norms. TS EAMCET rank required.",
+      "fees": {
+        "note": "Fees vary by affiliated college type (government/aided/unaided). JNTUH constituent colleges have regulated lower fees. Verify at jntuh.ac.in and TSCHE for current fee schedules.",
+        "source_url": "https://jntuh.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Hostel available at JNTUH campus. Individual affiliated college hostels vary.",
+      "placements": {
+        "note": "Placement statistics vary per affiliated college. Check individual college placement cells.",
+        "placement_page": "https://jntuh.ac.in/training-placements"
+      },
+      "scholarships": "Telangana state government scholarships (TS ePass). Central government schemes. Check jntuh.ac.in.",
+      "address": "Jawaharlal Nehru Technological University Hyderabad, Kukatpally, Hyderabad - 500 085, Telangana, India",
+      "contact_email": "Not verified — check https://jntuh.ac.in/contact",
+      "contact_phone": "Not verified — check https://jntuh.ac.in",
+      "source_urls": ["https://jntuh.ac.in", "https://tsche.ac.in"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "amrita",
+      "name": "Amrita Vishwa Vidyapeetham",
+      "short_names": ["amrita", "amrita university", "amrita vishwa vidyapeetham", "av"],
+      "official_website": "https://www.amrita.edu",
+      "admissions_page": "https://www.amrita.edu/admissions",
+      "city": "Multiple campuses: Coimbatore (HQ), Bengaluru, Chennai, Amritapuri, Amaravati",
+      "state": "Tamil Nadu (HQ), Karnataka, Andhra Pradesh, Kerala",
+      "type": "Private (Deemed University)",
+      "established": 2003,
+      "btech_branches": [
+        "Artificial Intelligence", "Biotechnology",
+        "Chemical Engineering", "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Computer Science and Engineering – AI",
+        "Computer Science and Engineering – Data Science",
+        "Computer Science and Engineering – Cyber Security",
+        "Electrical and Electronics Engineering (EEE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Mechanical Engineering",
+        "Robotics and Automation"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Apply via AEEE (Amrita Entrance Examination – Engineering) or JEE Main scores. Multiple phases of AEEE. Counselling by Amrita Directorate of Admissions.",
+      "entrance_exams": ["AEEE (Amrita Entrance Examination – Engineering)", "JEE Main", "SAT (for NRI/international)", "PUEEE"],
+      "eligibility_btech": "Passed Class 12 with Physics, Chemistry, Mathematics. Minimum marks as specified in current year's admission policy at amrita.edu.",
+      "fees": {
+        "note": "Fees vary by campus and branch. Verify current fee schedule at amrita.edu for each campus.",
+        "source_url": "https://www.amrita.edu/admissions",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — hostel facilities available at all campuses for boys and girls.",
+      "placements": {
+        "note": "Amrita has a Centre for International Programs and active placement activities. Check official portal for latest placement data by campus and batch.",
+        "placement_page": "https://www.amrita.edu/placement"
+      },
+      "scholarships": "Rank-based scholarships via AEEE. Merit scholarships available. Check amrita.edu for current schemes.",
+      "address": "Amrita Vishwa Vidyapeetham (HQ), Ettimadai, Coimbatore - 641 112, Tamil Nadu, India",
+      "contact_email": "admissions@amrita.edu",
+      "contact_phone": "Not verified — check https://www.amrita.edu/contact",
+      "source_urls": ["https://www.amrita.edu", "https://www.amrita.edu/admissions"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "rvce",
+      "name": "R.V. College of Engineering (RVCE), Bengaluru",
+      "short_names": ["rvce", "rv college", "rv college of engineering", "rvce bangalore", "rvce bengaluru"],
+      "official_website": "https://www.rvce.edu.in",
+      "admissions_page": "https://www.rvce.edu.in/admissions",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Private Aided / Autonomous (Affiliated to VTU)",
+      "established": 1963,
+      "btech_branches": [
+        "Aerospace Engineering", "Biotechnology", "Chemical Engineering",
+        "Civil Engineering", "Computer Science and Engineering (CSE)",
+        "Computer Science and Engineering – AI & ML",
+        "Computer Science and Engineering – Cyber Security",
+        "Computer Science and Engineering – Data Science",
+        "Electrical and Electronics Engineering (EEE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Industrial Engineering and Management",
+        "Information Science and Engineering (ISE)",
+        "Mechanical Engineering", "Telecommunication Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Admissions via KCET (for Karnataka students) and COMEDK UGET (for All-India students). Management quota admission also available.",
+      "entrance_exams": ["KCET (Karnataka CET)", "COMEDK UGET", "Management Quota"],
+      "eligibility_btech": "Passed Class 12 with Physics and Mathematics as compulsory subjects, plus Chemistry/Biotechnology/Biology/Computer Science with minimum aggregate marks as per KEA/COMEDK norms.",
+      "fees": {
+        "tuition_kcet_quota": "Regulated Karnataka state government fee structure",
+        "tuition_comedk_annual_approx": "Approx. Rs. 2.6 Lakhs to Rs. 3.0 Lakhs per year (as per COMEDK fee notification)",
+        "management_quota_note": "Management quota fees differ by branch — verify directly with RVCE admissions office",
+        "academic_year_reference": "Approximate — verify current fee schedule at rvce.edu.in",
+        "source_url": "https://www.rvce.edu.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — on-campus hostel accommodation is available for both boys and girls.",
+      "placements": {
+        "note": "RVCE has an active Department of Placement & Training. Check official placement reports at rvce.edu.in.",
+        "placement_page": "https://www.rvce.edu.in/placement"
+      },
+      "scholarships": "Karnataka state post-matric scholarships, fee concessions for reserved categories, and institutional merit awards.",
+      "address": "R.V. College of Engineering, Mysore Road, RV Vidyaniketan Post, Bengaluru - 560 059, Karnataka, India",
+      "contact_email": "principal@rvce.edu.in",
+      "contact_phone": "Not verified — check https://www.rvce.edu.in/contact-us",
+      "source_urls": ["https://www.rvce.edu.in", "https://kea.kar.nic.in", "https://comedk.org"],
+      "last_verified": "2024-10"
+    },
+
+    {
+      "id": "mite",
+      "name": "Mangalore Institute of Technology and Engineering (MITE), Moodabidri",
+      "short_names": ["mite", "mite college", "mite moodabidri", "mite mangalore", "mangalore institute of technology and engineering"],
+      "official_website": "https://mite.ac.in",
+      "admissions_page": "https://mite.ac.in/admissions",
+      "city": "Moodabidri (Mangaluru)",
+      "state": "Karnataka",
+      "type": "Private Autonomous (Affiliated to VTU)",
+      "established": 2007,
+      "btech_branches": [
+        "Aeronautical Engineering",
+        "Artificial Intelligence and Machine Learning (AI & ML)",
+        "Civil Engineering",
+        "Computer Science and Engineering (CSE)",
+        "Computer Science and Engineering – IoT",
+        "Electronics and Communication Engineering (ECE)",
+        "Information Science and Engineering (ISE)",
+        "Mechanical Engineering", "Mechatronics Engineering"
+      ],
+      "course_duration_btech": "4 Years (8 Semesters)",
+      "admission_process": "Admissions through KCET (Karnataka CET) conducted by KEA or COMEDK UGET for All-India candidates. Management quota admissions also available.",
+      "entrance_exams": ["KCET (Karnataka CET)", "COMEDK UGET"],
+      "eligibility_btech": "Passed 10+2 / Class 12 with Physics and Mathematics along with Chemistry/Biotechnology/Computer Science/Biology with minimum 45% aggregate marks (40% for reserved categories).",
+      "fees": {
+        "tuition_kcet_quota": "Regulated KEA government quota fees",
+        "tuition_comedk_annual_approx": "As per COMEDK consortium notification",
+        "academic_year_reference": "Approximate — verify current fee schedule at mite.ac.in",
+        "source_url": "https://mite.ac.in",
+        "last_verified": "2024-10"
+      },
+      "hostel": "Yes — separate on-campus hostels with mess facilities for boys and girls.",
+      "placements": {
+        "note": "MITE has a dedicated Department of Training and Placement. Check official portal for placement statistics.",
+        "placement_page": "https://mite.ac.in/placements"
+      },
+      "scholarships": "Karnataka state government scholarships (ePass / SSP) and management merit scholarships.",
+      "address": "Mangalore Institute of Technology & Engineering, Badaga Mijar, Moodabidri - 574 225, Mangaluru, Karnataka, India",
+      "contact_email": "info@mite.ac.in",
+      "contact_phone": "Not verified — check https://mite.ac.in/contact",
+      "source_urls": ["https://mite.ac.in", "https://kea.kar.nic.in"],
+      "last_verified": "2024-10"
+    }
+
+  ]
+}

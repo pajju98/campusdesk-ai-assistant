@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>CampusDesk AI • Student Query Chatbot 🎓</title>
+    <!-- Stylesheet with dual modern themes and fluid responsiveness -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <script>
+        // Apply saved theme instantly to prevent flash of wrong theme
+        (function() {
+            var savedTheme = localStorage.getItem('chatbot_theme') || localStorage.getItem('theme') || 'dark';
+            var isLight = (savedTheme === 'light' || savedTheme === 'white');
+            document.documentElement.setAttribute('data-theme', isLight ? 'light' : 'dark');
+            if (isLight) {
+                document.documentElement.classList.add('light-mode');
+            }
+            document.addEventListener('DOMContentLoaded', function() {
+                if (document.body) {
+                    document.body.classList.toggle('light-mode', isLight);
+                }
+            });
+        })();
+    </script>
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         APPLICATION VIEWPORT CONTAINER (100dvh full dynamic viewport)
+    ═══════════════════════════════════════════════════════════════════════ -->
+    <div class="app-layout">
+
+        <!-- ── STICKY TOP NAVIGATION BAR ─────────────────────────────────── -->
+        <header class="app-header">
+            <div class="header-inner">
+                <!-- Branding & Academic Identity -->
+                <div class="brand">
+                    <div class="brand-avatar">
+                        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                        <span class="ai-sparkle">✦</span>
+                    </div>
+                    <div class="brand-meta">
+                        <div class="brand-title-wrap">
+                            <h1 class="brand-name">CampusDesk AI</h1>
+                            <span class="brand-badge">Student Query Chatbot</span>
+                        </div>
+                        <div class="status-indicator">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Online • Karnataka &amp; Pan-India Admissions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Header Actions: Clear Chat & Theme Toggle -->
+                <div class="header-actions">
+                    <button id="clearChatBtn" class="header-btn" title="Clear chat history" aria-label="Clear Chat" onclick="clearChat()">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 6h18m-2 0v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6m3 0V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+                        </svg>
+                        <span class="btn-text">Clear Chat</span>
+                    </button>
+                    <button type="button" id="themeToggle" class="header-btn theme-toggle-btn themeToggleBtn" data-id="themeToggleBtn" aria-label="Toggle Dark/Light Mode" title="Switch Theme">
+                        <span id="themeIcon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- ── CONVERSATION FEED (Centered 820px reading container) ─────── -->
+        <main class="chat-main" id="chatMain">
+            <div class="chat-window" id="chatWindow">
+                <div class="chat-messages" id="chatMessages">
+
+                    <!-- Default Welcome Card from Assistant -->
+                    <div class="message-card bot-card" id="welcomeMessage">
+                        <div class="card-avatar bot-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="3"/>
+                                <path d="M12 2v3m0 14v3M2 12h3m14 0h3"/>
+                                <path d="m4.93 4.93 2.12 2.12m9.9 9.9 2.12 2.12M4.93 19.07l2.12-2.12m9.9-9.9 2.12-2.12"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-author">
+                                <span class="author-name">CampusDesk AI</span>
+                                <span class="author-tag">Admissions Assistant</span>
+                            </div>
+                            <div class="card-content">
+                                <p class="welcome-heading">
+                                    👋 <b>Hello! Welcome to CampusDesk AI.</b>
+                                </p>
+                                <p class="welcome-desc">
+                                    I provide verified data on <b>100+ premier engineering institutions across India</b> — including all 23 IITs, all 31 NITs, and 40+ premier Karnataka Engineering Colleges.
+                                </p>
+                                <div class="welcome-topics">
+                                    <span class="topic-pill">📚 Branches &amp; Courses</span>
+                                    <span class="topic-pill">💰 Verified Fees</span>
+                                    <span class="topic-pill">🎯 Official KEA Codes</span>
+                                    <span class="topic-pill">🏛️ JoSAA Quota Policy</span>
+                                    <span class="topic-pill">🏠 Hostels &amp; Campus</span>
+                                    <span class="topic-pill">⚖️ College Comparisons</span>
+                                </div>
+                                <p class="welcome-hint">
+                                    Click any suggestion chip below or type your question naturally!
+                                </p>
+                            </div>
+                            <div class="card-footer">
+                                <span class="message-time" id="welcomeTime"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ── FLOATING BOTTOM DOCK: Suggestions + Input Capsule ─────── -->
+            <footer class="chat-dock">
+                <div class="dock-container">
+
+                    <!-- Single-row horizontal non-wrapping suggestion strip -->
+                    <div class="suggestions suggestions-shelf options-bar" id="suggestionsArea">
+                        <div class="suggestion-buttons">
+                            <button class="suggestion-btn" onclick="sendSuggestion('List all IITs')">
+                                <span class="btn-chip-icon">🏛️</span> All 23 IITs
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('List of NITs in India')">
+                                <span class="btn-chip-icon">🏛️</span> All 31 NITs
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('KCET code for RVCE')">
+                                <span class="btn-chip-icon">🎯</span> KCET Code for RVCE
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('KEA code for MITE')">
+                                <span class="btn-chip-icon">🎯</span> KEA Code for MITE
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('Engineering colleges in Mangalore')">
+                                <span class="btn-chip-icon">🌊</span> Colleges in Mangaluru
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('Colleges in Bangalore under KCET')">
+                                <span class="btn-chip-icon">🏙️</span> Colleges in Bengaluru
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('NIT Surathkal home state quota')">
+                                <span class="btn-chip-icon">🏛️</span> NITK Home State Quota
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('Compare NITK and RVCE')">
+                                <span class="btn-chip-icon">⚖️</span> Compare NITK vs RVCE
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('What are the fees at IIT Bombay?')">
+                                <span class="btn-chip-icon">💰</span> IIT Bombay Fees
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('What BTech courses does IIT Madras offer?')">
+                                <span class="btn-chip-icon">📚</span> IIT Madras Courses
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('What documents are required for admission?')">
+                                <span class="btn-chip-icon">📄</span> Required Documents
+                            </button>
+                            <button class="suggestion-btn" onclick="sendSuggestion('help')">
+                                <span class="btn-chip-icon">❓</span> Help &amp; Capabilities
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Floating Capsule Input Bar -->
+                    <div class="chat-input-area">
+                        <div class="input-capsule">
+                            <textarea
+                                id="userInput"
+                                placeholder="Ask about colleges, fees, KEA codes, cutoffs, or comparisons..."
+                                rows="1"
+                                maxlength="500"
+                                aria-label="Query Input"
+                            ></textarea>
+                            <button id="sendButton" class="send-btn" aria-label="Send message" onclick="sendMessage()">
+                                <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="22" y1="2" x2="11" y2="13"/>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="input-disclaimer">
+                            Information is for general guidance. Verify critical deadlines on official KEA, JoSAA, or college portals.
+                        </p>
+                    </div>
+
+                </div>
+            </footer>
+        </main>
+
+    </div><!-- end .app-layout -->
+
+    <!-- Frontend logic with markdown parser, copy action, and theme handling -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,714 @@
+{
+  "_metadata": {
+    "title": "All 23 Indian Institutes of Technology (IITs)",
+    "description": "Comprehensive verified dataset for all 23 IITs across India",
+    "admission_channel": "JEE Advanced via JoSAA counselling (conducted annually across India)",
+    "last_updated": "2024-10"
+  },
+  "colleges": [
+    {
+      "id": "iit_bombay",
+      "name": "Indian Institute of Technology Bombay (IIT Bombay)",
+      "short_names": ["iit bombay", "iitb", "iit mumbai", "bombay iit"],
+      "category": "IIT",
+      "established": 1958,
+      "location": "Powai, Mumbai, Maharashtra - 400076",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "region": "West India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Aerospace Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Metallurgical Engineering & Materials Science",
+        "Engineering Physics",
+        "Energy Science and Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 to Rs. 1,34,000 (General/OBC)",
+        "fee_waivers": "100% tuition waiver for SC/ST/PwD and families with annual income < Rs. 1 Lakh. 2/3rd tuition waiver for income between Rs. 1–5 Lakhs.",
+        "hostel_per_semester": "Approx. Rs. 18,000 - Rs. 35,000 (including mess advances)"
+      },
+      "hostel": "Compulsory on-campus residential hostels with dining halls, sports grounds, and Wi-Fi.",
+      "placements": "Consistently highest domestic and international salary packages in India. Active Training & Placement Cell.",
+      "official_website": "https://www.iitb.ac.in",
+      "admissions_page": "https://www.iitb.ac.in/en/education/admissions"
+    },
+    {
+      "id": "iit_delhi",
+      "name": "Indian Institute of Technology Delhi (IIT Delhi)",
+      "short_names": ["iit delhi", "iitd", "iit new delhi", "delhi iit"],
+      "category": "IIT",
+      "established": 1961,
+      "location": "Hauz Khas, New Delhi, Delhi - 110016",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "region": "North India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Mathematics and Computing",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Biochemical Engineering & Biotechnology",
+        "Textile and Fibre Engineering",
+        "Energy Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Full tuition waiver for SC/ST/PwD and income < Rs. 1 Lakh; partial waiver for income Rs. 1–5 Lakhs.",
+        "hostel_per_semester": "Approx. Rs. 20,000 - Rs. 32,000"
+      },
+      "hostel": "Available on-campus in 14+ residential halls (Nilgiri, Karakoram, Aravali, Kailash, etc.).",
+      "placements": "Top tier national and global placement record. Average CTC consistently among top 3 IITs.",
+      "official_website": "https://home.iitd.ac.in",
+      "admissions_page": "https://home.iitd.ac.in/admissions.php"
+    },
+    {
+      "id": "iit_madras",
+      "name": "Indian Institute of Technology Madras (IIT Madras)",
+      "short_names": ["iit madras", "iitm", "iit chennai", "madras iit"],
+      "category": "IIT",
+      "established": 1959,
+      "location": "Sardar Patel Road, Chennai, Tamil Nadu - 600036",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "region": "South India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Aerospace Engineering",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Naval Architecture and Ocean Engineering",
+        "Biological Engineering",
+        "Engineering Design"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Government of India tuition remission scheme applies for low-income and SC/ST/PwD categories.",
+        "hostel_per_semester": "Approx. Rs. 25,000 - Rs. 35,000 (including mess)"
+      },
+      "hostel": "Lush 630-acre residential campus with 20+ hostels and wildlife sanctuary environment.",
+      "placements": "Consistently ranked #1 in NIRF Overall for multiple consecutive years. Over 1,500 offers annually.",
+      "official_website": "https://www.iitm.ac.in",
+      "admissions_page": "https://www.iitm.ac.in/academics/admissions"
+    },
+    {
+      "id": "iit_kanpur",
+      "name": "Indian Institute of Technology Kanpur (IIT Kanpur)",
+      "short_names": ["iit kanpur", "iitk", "kanpur iit"],
+      "category": "IIT",
+      "established": 1959,
+      "location": "Kalyanpur, Kanpur, Uttar Pradesh - 208016",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering",
+        "Aerospace Engineering",
+        "Mechanical Engineering",
+        "Chemical Engineering",
+        "Materials Science and Engineering",
+        "Civil Engineering",
+        "Biological Sciences and Bioengineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Central government tuition waivers for SC/ST/PwD and lower income slabs.",
+        "hostel_per_semester": "Approx. Rs. 20,000 - Rs. 30,000"
+      },
+      "hostel": "100% residential campus with comprehensive Halls of Residence.",
+      "placements": "Pioneer of computer science education in India with stellar research and corporate recruitment.",
+      "official_website": "https://www.iitk.ac.in",
+      "admissions_page": "https://www.iitk.ac.in/doaa/admissions"
+    },
+    {
+      "id": "iit_kharagpur",
+      "name": "Indian Institute of Technology Kharagpur (IIT Kharagpur)",
+      "short_names": ["iit kharagpur", "iit kgp", "kharagpur iit", "iitkgp"],
+      "category": "IIT",
+      "established": 1951,
+      "location": "Kharagpur, Paschim Medinipur, West Bengal - 721302",
+      "city": "Kharagpur",
+      "state": "West Bengal",
+      "region": "East India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electronics and Electrical Communication Engineering",
+        "Mechanical Engineering",
+        "Electrical Engineering",
+        "Aerospace Engineering",
+        "Ocean Engineering and Naval Architecture",
+        "Mining Engineering",
+        "Agricultural and Food Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Industrial and Systems Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Standard MHRD fee concession and merit-cum-means assistance.",
+        "hostel_per_semester": "Approx. Rs. 25,000 - Rs. 35,000"
+      },
+      "hostel": "India's first IIT; sprawling 2,100-acre campus with 21 Halls of Residence.",
+      "placements": "Largest graduating cohort among all IITs with 1,600+ placement offers per season.",
+      "official_website": "https://www.iitkgp.ac.in",
+      "admissions_page": "https://www.iitkgp.ac.in/admissions"
+    },
+    {
+      "id": "iit_roorkee",
+      "name": "Indian Institute of Technology Roorkee (IIT Roorkee)",
+      "short_names": ["iit roorkee", "iitr", "roorkee iit", "thomason college"],
+      "category": "IIT",
+      "established": 1847,
+      "location": "Roorkee, Haridwar District, Uttarakhand - 247667",
+      "city": "Roorkee",
+      "state": "Uttarakhand",
+      "region": "North India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Data Science and Artificial Intelligence",
+        "Electrical Engineering",
+        "Electronics and Communication Engineering",
+        "Civil Engineering (Pioneer in India)",
+        "Mechanical Engineering",
+        "Chemical Engineering",
+        "Earthquake Engineering",
+        "Architecture & Planning"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Full/partial tuition waivers according to government income criteria.",
+        "hostel_per_semester": "Approx. Rs. 22,000 - Rs. 32,000"
+      },
+      "hostel": "Oldest technical institution in Asia with extensive student bhavans and sports facilities.",
+      "placements": "Reputed for highest placements in core engineering, tech consulting, and software development.",
+      "official_website": "https://www.iitr.ac.in",
+      "admissions_page": "https://www.iitr.ac.in/admissions"
+    },
+    {
+      "id": "iit_guwahati",
+      "name": "Indian Institute of Technology Guwahati (IIT Guwahati)",
+      "short_names": ["iit guwahati", "iitg", "guwahati iit"],
+      "category": "IIT",
+      "established": 1994,
+      "location": "Amingaon, North Guwahati, Assam - 781039",
+      "city": "Guwahati",
+      "state": "Assam",
+      "region": "North East",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Data Science and Artificial Intelligence",
+        "Electronics and Communication Engineering",
+        "Electrical and Electronics Engineering",
+        "Mechanical Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Design (B.Des through UCEED)",
+        "Biosciences and Bioengineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "100% waiver for SC/ST/PwD and lower income categories.",
+        "hostel_per_semester": "Approx. Rs. 24,000 - Rs. 34,000"
+      },
+      "hostel": "Picturesque 700-acre campus on the banks of Brahmaputra with dedicated hostels for all students.",
+      "placements": "Over 1,000 domestic and international offers annually with top tech recruiters.",
+      "official_website": "https://www.iitg.ac.in",
+      "admissions_page": "https://www.iitg.ac.in/acad/admissions"
+    },
+    {
+      "id": "iit_bhu",
+      "name": "Indian Institute of Technology (BHU) Varanasi (IIT BHU)",
+      "short_names": ["iit bhu", "iit varanasi", "bhu iit", "it bhu"],
+      "category": "IIT",
+      "established": 1919,
+      "location": "Banaras Hindu University Campus, Varanasi, Uttar Pradesh - 221005",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electronics Engineering",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Metallurgical Engineering",
+        "Mining Engineering",
+        "Pharmaceutical Engineering and Technology",
+        "Ceramic Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "MHRD guidelines applicable for tuition remission.",
+        "hostel_per_semester": "Approx. Rs. 15,000 - Rs. 25,000"
+      },
+      "hostel": "Residential campus within the historic Banaras Hindu University.",
+      "placements": "Renowned for competitive coding culture and massive hiring in software and core manufacturing.",
+      "official_website": "https://www.iitbhu.ac.in",
+      "admissions_page": "https://www.iitbhu.ac.in/acad/admissions"
+    },
+    {
+      "id": "iit_hyderabad",
+      "name": "Indian Institute of Technology Hyderabad (IIT Hyderabad)",
+      "short_names": ["iit hyderabad", "iith", "hyderabad iit"],
+      "category": "IIT",
+      "established": 2008,
+      "location": "Near NH-65, Kandi, Sangareddy, Telangana - 502284",
+      "city": "Sangareddy",
+      "state": "Telangana",
+      "region": "South India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Artificial Intelligence (Pioneer B.Tech in AI in India)",
+        "Electrical Engineering",
+        "Biomedical Engineering",
+        "Mechanical Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Engineering Physics",
+        "Biotechnology and Bioinformatics"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Central government fee remission slabs apply.",
+        "hostel_per_semester": "Approx. Rs. 28,000 - Rs. 38,000"
+      },
+      "hostel": "State-of-the-art radiant cooling residential buildings designed in collaboration with Japanese architects.",
+      "placements": "Ranked #8 in NIRF Engineering (2024); exceptional hiring in AI, semiconductors, and software.",
+      "official_website": "https://www.iith.ac.in",
+      "admissions_page": "https://www.iith.ac.in/academics/admissions"
+    },
+    {
+      "id": "iit_indore",
+      "name": "Indian Institute of Technology Indore (IIT Indore)",
+      "short_names": ["iit indore", "iiti", "indore iit"],
+      "category": "IIT",
+      "established": 2009,
+      "location": "Khandwa Road, Simrol, Indore, Madhya Pradesh - 453552",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "region": "Central India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Metallurgical Engineering and Materials Science",
+        "Space Sciences and Engineering",
+        "Chemical Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Full/partial waivers per central guidelines.",
+        "hostel_per_semester": "Approx. Rs. 25,000 - Rs. 35,000"
+      },
+      "hostel": "Modern residential halls with single occupancy rooms for undergraduate students.",
+      "placements": "Consistently high placement rate with notable research citations per faculty.",
+      "official_website": "https://www.iiti.ac.in",
+      "admissions_page": "https://academic.iiti.ac.in"
+    },
+    {
+      "id": "iit_bhubaneswar",
+      "name": "Indian Institute of Technology Bhubaneswar (IIT Bhubaneswar)",
+      "short_names": ["iit bhubaneswar", "iit bbs", "bhubaneswar iit"],
+      "category": "IIT",
+      "established": 2008,
+      "location": "Argul, Khordha, Bhubaneswar, Odisha - 752050",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "region": "East India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electronics and Communication Engineering",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Metallurgical and Materials Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Standard JoSAA/IIT tuition remission applies.",
+        "hostel_per_semester": "Approx. Rs. 20,000 - Rs. 30,000"
+      },
+      "hostel": "Sprawling 936-acre green campus at the foothills of Barunei Hill with on-campus student housing.",
+      "placements": "Strong hiring from multinational tech and core infrastructure companies.",
+      "official_website": "https://www.iitbbs.ac.in",
+      "admissions_page": "https://www.iitbbs.ac.in/admission.php"
+    },
+    {
+      "id": "iit_gandhinagar",
+      "name": "Indian Institute of Technology Gandhinagar (IIT Gandhinagar)",
+      "short_names": ["iit gandhinagar", "iitgn", "gandhinagar iit"],
+      "category": "IIT",
+      "established": 2008,
+      "location": "Palaj, Gandhinagar, Gujarat - 382355",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "region": "West India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Artificial Intelligence",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Materials Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Standard income-linked central tuition waivers.",
+        "hostel_per_semester": "Approx. Rs. 25,000 - Rs. 35,000"
+      },
+      "hostel": "5-star GRIHA rated sustainable campus along the Sabarmati river with fully air-conditioned hostels.",
+      "placements": "Renowned for multidisciplinary curriculum, liberal arts integration, and global graduate admissions.",
+      "official_website": "https://www.iitgn.ac.in",
+      "admissions_page": "https://www.iitgn.ac.in/admissions"
+    },
+    {
+      "id": "iit_ropar",
+      "name": "Indian Institute of Technology Ropar (IIT Ropar)",
+      "short_names": ["iit ropar", "iitrpr", "ropar iit"],
+      "category": "IIT",
+      "established": 2008,
+      "location": "Bara Phool, Birla Seed Farms, Rupnagar, Punjab - 140001",
+      "city": "Rupnagar",
+      "state": "Punjab",
+      "region": "North India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Mathematics and Computing",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Metallurgical and Materials Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Central government fee waivers for reserved and EWS categories.",
+        "hostel_per_semester": "Approx. Rs. 20,000 - Rs. 30,000"
+      },
+      "hostel": "Brand new 500-acre residential campus on the bank of the Satluj river.",
+      "placements": "Ranked among the top research-intensive institutes in India with high placement percentage in tech.",
+      "official_website": "https://www.iitrpr.ac.in",
+      "admissions_page": "https://www.iitrpr.ac.in/admissions"
+    },
+    {
+      "id": "iit_patna",
+      "name": "Indian Institute of Technology Patna (IIT Patna)",
+      "short_names": ["iit patna", "iitp", "patna iit"],
+      "category": "IIT",
+      "established": 2008,
+      "location": "Bihta, Patna, Bihar - 801106",
+      "city": "Patna",
+      "state": "Bihar",
+      "region": "East India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Artificial Intelligence and Data Science",
+        "Electrical and Electronics Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Metallurgical and Materials Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Full fee waiver for SC/ST/PwD; 2/3rd or full waiver based on parental income.",
+        "hostel_per_semester": "Approx. Rs. 20,000 - Rs. 28,000"
+      },
+      "hostel": "500-acre permanent campus at Bihta with residential hostels (CV Raman, Aryabhatta, etc.).",
+      "placements": "Recognized for stellar performance in Google Summer of Code (GSoC) and top tech hiring.",
+      "official_website": "https://www.iitp.ac.in",
+      "admissions_page": "https://www.iitp.ac.in/index.php/acad/admission"
+    },
+    {
+      "id": "iit_mandi",
+      "name": "Indian Institute of Technology Mandi (IIT Mandi)",
+      "short_names": ["iit mandi", "mandi iit"],
+      "category": "IIT",
+      "established": 2009,
+      "location": "Kamand, Mandi, Himachal Pradesh - 175005",
+      "city": "Mandi",
+      "state": "Himachal Pradesh",
+      "region": "North India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Data Science and Engineering",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Bioengineering",
+        "General Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Standard national IIT tuition fee structure.",
+        "hostel_per_semester": "Approx. Rs. 22,000 - Rs. 32,000"
+      },
+      "hostel": "Scenic Himalayan campus in Kamand valley divided into South and North campuses.",
+      "placements": "Strong recruiter network in AI, automotive, power systems, and software engineering.",
+      "official_website": "https://www.iitmandi.ac.in",
+      "admissions_page": "https://www.iitmandi.ac.in/academics/admissions"
+    },
+    {
+      "id": "iit_jodhpur",
+      "name": "Indian Institute of Technology Jodhpur (IIT Jodhpur)",
+      "short_names": ["iit jodhpur", "iitj", "jodhpur iit"],
+      "category": "IIT",
+      "established": 2008,
+      "location": "NH 62, Nagaur Road, Karwar, Jodhpur, Rajasthan - 342030",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "region": "North India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Artificial Intelligence and Data Science",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil and Infrastructure Engineering",
+        "Chemical Engineering",
+        "Materials Engineering",
+        "Bioengineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Category and income linked waivers as per central policy.",
+        "hostel_per_semester": "Approx. Rs. 20,000 - Rs. 30,000"
+      },
+      "hostel": "852-acre smart eco-campus with modern residential dormitories.",
+      "placements": "Significant year-on-year growth in median packages and semiconductor/AI opportunities.",
+      "official_website": "https://www.iitj.ac.in",
+      "admissions_page": "https://www.iitj.ac.in/academics"
+    },
+    {
+      "id": "iit_tirupati",
+      "name": "Indian Institute of Technology Tirupati (IIT Tirupati)",
+      "short_names": ["iit tirupati", "iittp", "tirupati iit"],
+      "category": "IIT",
+      "established": 2015,
+      "location": "Yerpedu, Tirupati District, Andhra Pradesh - 517619",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "region": "South India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "100% waiver for SC/ST/PwD and income < 1 LPA.",
+        "hostel_per_semester": "Approx. Rs. 22,000 - Rs. 30,000"
+      },
+      "hostel": "530-acre permanent campus at Yerpedu with comprehensive student amenities.",
+      "placements": "Mentored initially by IIT Madras; rapid growth in campus recruitment.",
+      "official_website": "https://www.iittp.ac.in",
+      "admissions_page": "https://www.iittp.ac.in/admissions"
+    },
+    {
+      "id": "iit_palakkad",
+      "name": "Indian Institute of Technology Palakkad (IIT Palakkad)",
+      "short_names": ["iit palakkad", "iitpkd", "palakkad iit"],
+      "category": "IIT",
+      "established": 2015,
+      "location": "Kanjikode, Palakkad, Kerala - 678623",
+      "city": "Palakkad",
+      "state": "Kerala",
+      "region": "South India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Data Science",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Standard IIT Council fee remission criteria.",
+        "hostel_per_semester": "Approx. Rs. 20,000 - Rs. 30,000"
+      },
+      "hostel": "Permanent campus at Nila and Sahyadri campuses in Kanjikode.",
+      "placements": "Active placement cell with increasing top tier tech recruitments.",
+      "official_website": "https://www.iitpkd.ac.in",
+      "admissions_page": "https://www.iitpkd.ac.in/admission"
+    },
+    {
+      "id": "iit_goa",
+      "name": "Indian Institute of Technology Goa (IIT Goa)",
+      "short_names": ["iit goa", "goa iit"],
+      "category": "IIT",
+      "established": 2016,
+      "location": "GEC Campus, Farmagudi, Ponda, Goa - 403401",
+      "city": "Ponda",
+      "state": "Goa",
+      "region": "West India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Mathematics and Computing",
+        "Electrical Engineering",
+        "Mechanical Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Full/partial waivers per central guidelines.",
+        "hostel_per_semester": "Approx. Rs. 20,000 - Rs. 30,000"
+      },
+      "hostel": "Hostel facilities provided with mess and recreational amenities.",
+      "placements": "Consistently competitive placement record with high average CTC in software engineering.",
+      "official_website": "https://www.iitgoa.ac.in",
+      "admissions_page": "https://www.iitgoa.ac.in/admissions"
+    },
+    {
+      "id": "iit_dharwad",
+      "name": "Indian Institute of Technology Dharwad (IIT Dharwad)",
+      "short_names": ["iit dharwad", "iitdh", "dharwad iit", "iit karnataka dharwad"],
+      "category": "IIT",
+      "established": 2016,
+      "location": "Permanent Campus, Chikkamalligawad, Dharwad, Karnataka - 580007",
+      "city": "Dharwad",
+      "state": "Karnataka",
+      "region": "South India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Data Science and Artificial Intelligence",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil and Infrastructure Engineering",
+        "Chemical Engineering",
+        "Interdisciplinary Sciences"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Central government fee waivers for SC/ST/PwD and economically weaker sections.",
+        "hostel_per_semester": "Approx. Rs. 24,000 - Rs. 34,000"
+      },
+      "hostel": "Brand new 470-acre permanent GRIHA 5-star campus in Dharwad with modern hostel facilities.",
+      "placements": "Mentored initially by IIT Bombay; strong hiring from Amazon, Microsoft, Qualcomm, and Intel.",
+      "official_website": "https://www.iitdh.ac.in",
+      "admissions_page": "https://www.iitdh.ac.in/admissions"
+    },
+    {
+      "id": "iit_bhilai",
+      "name": "Indian Institute of Technology Bhilai (IIT Bhilai)",
+      "short_names": ["iit bhilai", "iitbh", "bhilai iit"],
+      "category": "IIT",
+      "established": 2016,
+      "location": "Kutelabhata, Durg District, Bhilai, Chhattisgarh - 491001",
+      "city": "Bhilai",
+      "state": "Chhattisgarh",
+      "region": "Central India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Data Science and Artificial Intelligence",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Mechatronics Engineering",
+        "Materials Science and Metallurgical Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Income-linked tuition fee concessions applicable.",
+        "hostel_per_semester": "Approx. Rs. 20,000 - Rs. 30,000"
+      },
+      "hostel": "State-of-the-art residential facilities at the permanent Kutelabhata campus.",
+      "placements": "Growing placement network with regular visits from top Indian tech recruiters.",
+      "official_website": "https://www.iitbhilai.ac.in",
+      "admissions_page": "https://www.iitbhilai.ac.in/index.php?pid=admissions"
+    },
+    {
+      "id": "iit_jammu",
+      "name": "Indian Institute of Technology Jammu (IIT Jammu)",
+      "short_names": ["iit jammu", "iitjm", "jammu iit"],
+      "category": "IIT",
+      "established": 2016,
+      "location": "Jagti, NH-44, PO Nagrota, Jammu, J&K - 181221",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "region": "North India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Materials Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Central tuition waiver policy applies.",
+        "hostel_per_semester": "Approx. Rs. 22,000 - Rs. 32,000"
+      },
+      "hostel": "Modern residential campus at Jagti with Himalayan views and full security.",
+      "placements": "Active placement cell with participation from leading IT, finance, and engineering firms.",
+      "official_website": "https://www.iitjammu.ac.in",
+      "admissions_page": "https://www.iitjammu.ac.in/academic"
+    },
+    {
+      "id": "iit_dhanbad",
+      "name": "Indian Institute of Technology (ISM) Dhanbad (IIT Dhanbad)",
+      "short_names": ["iit dhanbad", "iit ism", "ism dhanbad", "iit ism dhanbad"],
+      "category": "IIT",
+      "established": 1926,
+      "location": "Police Line, Sardar Patel Nagar, Dhanbad, Jharkhand - 826004",
+      "city": "Dhanbad",
+      "state": "Jharkhand",
+      "region": "East India",
+      "admission_channel": "JEE Advanced via JoSAA Counselling",
+      "popular_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Mining Engineering (World renowned)",
+        "Petroleum Engineering",
+        "Applied Geophysics / Geology",
+        "Electrical Engineering",
+        "Electronics and Communication Engineering",
+        "Mechanical Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Environmental Engineering"
+      ],
+      "approx_fee": {
+        "tuition_per_semester_general": "Approx. Rs. 1,00,000 (General/OBC)",
+        "fee_waivers": "Government of India tuition remission schemes applicable.",
+        "hostel_per_semester": "Approx. Rs. 18,000 - Rs. 28,000"
+      },
+      "hostel": "Historic residential campus with extensive hostels (Amber, Diamond, Jasper, Topaz, Opal, etc.).",
+      "placements": "Global leader in mining and energy sectors, alongside high-paying software and consulting offers.",
+      "official_website": "https://www.iitism.ac.in",
+      "admissions_page": "https://www.iitism.ac.in/admissions.php"
+    }
+  ]
+}
