@@ -19,8 +19,9 @@ import importlib.metadata
 sys.stdout.reconfigure(encoding='utf-8')
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-if PROJECT_ROOT not in sys.path:
-    sys.path.insert(0, PROJECT_ROOT)
+BACKEND_DIR = os.path.join(PROJECT_ROOT, "backend")
+if BACKEND_DIR not in sys.path:
+    sys.path.insert(0, BACKEND_DIR)
 
 print("=" * 70)
 print("  STUDENT QUERY CHATBOT - COMPREHENSIVE SYSTEM VERIFICATION")
@@ -52,7 +53,7 @@ except Exception as e:
 # 2. Dataset Integrity Check (data/colleges.json)
 # ─────────────────────────────────────────────────────────────────────────────
 try:
-    dataset_path = os.path.join(PROJECT_ROOT, "data", "colleges.json")
+    dataset_path = os.path.join(BACKEND_DIR, "data", "colleges.json")
     with open(dataset_path, "r", encoding="utf-8") as f:
         colleges_data = json.load(f)
     colleges = colleges_data.get("colleges", [])
@@ -181,7 +182,7 @@ except Exception as e:
 # 6. JavaScript Client Verification (script.js syntax & logic review)
 # ─────────────────────────────────────────────────────────────────────────────
 try:
-    script_path = os.path.join(PROJECT_ROOT, "static", "script.js")
+    script_path = os.path.join(PROJECT_ROOT, "frontend", "static", "script.js")
     with open(script_path, "r", encoding="utf-8") as f:
         js_code = f.read()
     

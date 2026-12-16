@@ -11,13 +11,27 @@ This file:
          follow-up suggestion chips in a "suggestions" array.
 """
 
+import os
+import sys
 from flask import Flask, render_template, request, jsonify
+
+_BACKEND_DIR = os.path.dirname(os.path.abspath(__file__))
+_PROJECT_ROOT = os.path.dirname(_BACKEND_DIR)
+_FRONTEND_DIR = os.path.join(_PROJECT_ROOT, "frontend")
+
+if _BACKEND_DIR not in sys.path:
+    sys.path.insert(0, _BACKEND_DIR)
+
 from chatbot import get_response  # Import our chatbot brain
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Create the Flask application
 # ─────────────────────────────────────────────────────────────────────────────
-app = Flask(__name__)
+app = Flask(
+    __name__,
+    template_folder=os.path.join(_FRONTEND_DIR, "templates"),
+    static_folder=os.path.join(_FRONTEND_DIR, "static"),
+)
 
 
 # ─────────────────────────────────────────────────────────────────────────────

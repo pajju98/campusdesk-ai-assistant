@@ -14,20 +14,20 @@ Built using **Python (Flask)** on the backend and modern **HTML/CSS/JavaScript**
 
 ## 🏫 Comprehensive Institution Coverage (100+ Institutions)
 
-### 1. All 23 Indian Institutes of Technology (IITs) — `data/iits.json`
+### 1. All 23 Indian Institutes of Technology (IITs) — `backend/data/iits.json`
 - **Established IITs:** IIT Bombay, IIT Delhi, IIT Madras, IIT Kanpur, IIT Kharagpur, IIT Roorkee, IIT Guwahati, IIT (BHU) Varanasi, IIT (ISM) Dhanbad
 - **Modern IITs:** IIT Hyderabad, IIT Indore, IIT Bhubaneswar, IIT Gandhinagar, IIT Ropar, IIT Patna, IIT Mandi, IIT Jodhpur
 - **Third Generation IITs:** IIT Tirupati, IIT Palakkad, IIT Goa, IIT Dharwad, IIT Bhilai, IIT Jammu
 - *Admission Channel:* JEE Advanced through JoSAA counselling.
 
-### 2. All 31 National Institutes of Technology (NITs) + IIEST Shibpur — `data/nits.json`
+### 2. All 31 National Institutes of Technology (NITs) + IIEST Shibpur — `backend/data/nits.json`
 - **Top NITs:** NIT Trichy, NITK Surathkal, NIT Warangal, NIT Rourkela, VNIT Nagpur, MNIT Jaipur, MNNIT Allahabad, NIT Calicut, NIT Silchar, NIT Durgapur, NIT Kurukshetra, SVNIT Surat, MANIT Bhopal, NIT Jalandhar, NIT Jamshedpur, NIT Patna, NIT Raipur, NIT Hamirpur, etc.
 - **North-East & Hill NITs:** NIT Meghalaya, NIT Agartala, NIT Uttarakhand, NIT Arunachal Pradesh, NIT Manipur, NIT Mizoram, NIT Nagaland, NIT Sikkim, NIT Srinagar.
 - **UT & Newer NITs:** NIT Delhi, NIT Goa, NIT Puducherry, NIT Andhra Pradesh.
 - **IIEST Shibpur:** Indian Institute of Engineering Science and Technology (Howrah, West Bengal).
 - *Admission Channel:* JEE Main through JoSAA / CSAB counselling with 50% Home State (HS) Quota and 50% Other State (OS) Quota.
 
-### 3. Major Karnataka Engineering Institutions (4 Regions) — `data/karnataka_engineering.json`
+### 3. Major Karnataka Engineering Institutions (4 Regions) — `backend/data/karnataka_engineering.json`
 - **Bengaluru Region:**
   - RVCE (KEA Code `E005`), BMSCE (`E006`), MSRIT (`E007`), UVCE (`E001`), PESU (`E013`), DSCE (`E010`), BIT (`E008`), Sir MVIT (`E012`), BMSIT (`E092`), RNSIT (`E094`), CMRIT (`E097`), NHCE (`E109`), Oxford (`E099`), MVJCE (`E016`), NMIT (`E108`).
 - **Coastal Karnataka (Dakshina Kannada & Udupi):**
@@ -57,32 +57,34 @@ Built using **Python (Flask)** on the backend and modern **HTML/CSS/JavaScript**
 
 ```
 Chatbot_Edu/
-├── data/
-│   ├── colleges.json           ← Base verified premier colleges across India
-│   ├── iits.json               ← All 23 Indian Institutes of Technology
-│   ├── karnataka_engineering.json ← 40+ premier Karnataka institutions categorized by 4 regions
-│   └── nits.json               ← All 31 National Institutes of Technology + IIEST Shibpur
+├── backend/
+│   ├── data/
+│   │   ├── colleges.json           ← Base verified premier colleges across India
+│   │   ├── iits.json               ← All 23 Indian Institutes of Technology
+│   │   ├── karnataka_engineering.json ← 40+ premier Karnataka institutions categorized by 4 regions
+│   │   └── nits.json               ← All 31 National Institutes of Technology + IIEST Shibpur
+│   ├── app.py                      ← Flask web server and /chat, /api/chat API endpoints
+│   └── chatbot.py                  ← Multi-dataset modular loader, NLP router, and response generators
+├── frontend/
+│   ├── static/
+│   │   ├── script.js               ← Asynchronous chat handler, theme persistence, copy & keyboard input
+│   │   └── style.css               ← Dual-theme CSS variables, responsive message bubbles, and tables
+│   └── templates/
+│       └── index.html              ← Responsive chat interface with single-row scrollable suggestion chips
 ├── scripts/
-│   ├── generate_karnataka.py   ← Dataset builder for Karnataka engineering colleges
-│   └── generate_nits.py        ← Dataset builder for all 31 NITs + IIEST Shibpur
-├── static/
-│   ├── script.js               ← Asynchronous chat handler, theme persistence, copy & keyboard input
-│   └── style.css               ← Dual-theme CSS variables, responsive message bubbles, and tables
-├── templates/
-│   └── index.html              ← Responsive chat interface with single-row scrollable suggestion chips
+│   ├── generate_karnataka.py       ← Dataset builder for Karnataka engineering colleges
+│   └── generate_nits.py            ← Dataset builder for all 31 NITs + IIEST Shibpur
 ├── tests/
-│   ├── test_chatbot.py         ← Core capability test suite (47 tests)
-│   ├── test_fuzzy.py           ← Fuzzy matching & word-order tests (13 tests)
-│   ├── test_mega_dataset.py    ← Nationwide IIT/NIT/KEA/regional tests (29 tests)
-│   ├── test_paraphrases.py     ← Semantic paraphrase consistency suite (55 variations)
-│   ├── test_suggestions.py     ← Contextual follow-up chip tests (10 tests)
-│   ├── test_system.py          ← End-to-end Flask & frontend asset checks (21 tests)
-│   └── verify_live_api.py      ← Live HTTP endpoint smoke test (16 queries)
-├── .gitignore                  ← Ignores .venv, __pycache__, instance, .env, IDE, and OS files
-├── README.md                   ← Complete project documentation
-├── app.py                      ← Flask web server and /chat, /api/chat API endpoints
-├── chatbot.py                  ← Multi-dataset modular loader, NLP router, and response generators
-└── requirements.txt            ← Lightweight dependencies (Flask)
+│   ├── test_chatbot.py             ← Core capability test suite (47 tests)
+│   ├── test_fuzzy.py               ← Fuzzy matching & word-order tests (13 tests)
+│   ├── test_mega_dataset.py        ← Nationwide IIT/NIT/KEA/regional tests (29 tests)
+│   ├── test_paraphrases.py         ← Semantic paraphrase consistency suite (55 variations)
+│   ├── test_suggestions.py         ← Contextual follow-up chip tests (10 tests)
+│   ├── test_system.py              ← End-to-end Flask & frontend asset checks (21 tests)
+│   └── verify_live_api.py          ← Live HTTP endpoint smoke test (16 queries)
+├── .gitignore                      ← Ignores .venv, __pycache__, instance, .env, IDE, and OS files
+├── README.md                       ← Complete project documentation
+└── requirements.txt                ← Lightweight dependencies (Flask)
 ```
 
 ---
@@ -129,7 +131,7 @@ python tests/test_system.py
 
 ### 4. Start the Application
 ```bash
-python app.py
+python backend/app.py
 ```
 Open your browser and navigate to:
 ```
@@ -142,7 +144,7 @@ python tests/verify_live_api.py
 ```
 
 ### 5. Regenerating Datasets (Optional)
-If you edit the dataset builder scripts, regenerate the JSON files under `data/` with:
+If you edit the dataset builder scripts, regenerate the JSON files under `backend/data/` with:
 ```bash
 python scripts/generate_nits.py
 python scripts/generate_karnataka.py

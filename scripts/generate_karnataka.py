@@ -1415,7 +1415,7 @@ KARNATAKA_COLLEGES = [
 
 def main():
     project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    out_dir = os.path.join(project_root, "data")
+    out_dir = os.path.join(project_root, "backend", "data")
     os.makedirs(out_dir, exist_ok=True)
     out_file = os.path.join(out_dir, "karnataka_engineering.json")
 
